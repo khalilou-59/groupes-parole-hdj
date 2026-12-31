@@ -48,15 +48,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « On connaît souvent la théorie sur le sommeil — “pas d'écran, heure fixe” — mais dans la vraie vie, quand il est 2 h du matin et que la tête ne s'arrête pas, c'est beaucoup moins simple. Aujourd'hui on parle de ce qui se passe vraiment le soir et la nuit pour vous. »
-- **Brise-glace :** « Pour vous, le moment du coucher évoque plutôt un soulagement, une appréhension, ou un moment neutre ? »
-
-### 1. Accueil, cadre & météo du coucher (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Dédramatiser d'emblée le sujet en quittant le registre des injonctions.*
 
-- Rappeler les 5 règles du cadre (dont pas de conseils de médicaments entre pairs).
-- Prononcer la phrase d'ouverture.
-- Brise-glace : coucher = soulagement, appréhension ou neutre ?
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. On connaît souvent la théorie sur le sommeil — “pas d'écran, heure fixe” — mais dans la vraie vie, quand il est 2 h du matin et que la tête ne s'arrête pas, c'est beaucoup moins simple. Aujourd'hui on parle de ce qui se passe vraiment le soir et la nuit pour vous. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Insister sur la règle 4 : on parle de notre vécu des nuits et des rituels, mais jamais de conseils de somnifères ou de doses entre nous (ça reste avec le médecin ou l'atelier ETP Sommeil).
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté des pensées aujourd'hui — surtout si la nuit a été courte : est-ce plutôt calme, flou/fatigué, ou déjà en train de tourner vite ? … » « Et pour ouvrir notre échange en douceur : Pour vous, le moment du coucher évoque plutôt un soulagement, une appréhension, ou un moment neutre ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. Vécu des soirées et des réveils nocturnes (`10 – 26 min (16 min)` | 45 min : `07 – 19 min (12 min)`)
 *Objectif : Explorer pourquoi la nuit amplifie souvent les soucis et l'anxiété.*

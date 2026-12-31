@@ -464,6 +464,53 @@
       color: #363147;
     }
 
+    .substep-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .substep-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .substep-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .substep-head h4 { margin: 0; font-size: 14.5px; color: var(--text); }
+    .substep-time {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .substep-verbatim {
+      margin: 0 0 6px;
+      font-size: 14px;
+      color: #1f1b2e;
+      background: #faf9ff;
+      border: 1px solid var(--primary-border);
+      border-radius: 7px;
+      padding: 9px 12px;
+      line-height: 1.5;
+    }
+    .substep-repere {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-style: italic;
+    }
+
     ul.clean-list {
       margin: 6px 0 0;
       padding-left: 20px;
@@ -626,7 +673,7 @@
     </div>
   </div>
 
-  <script src="./catalogue_parole.js?v=20261231a"></script>
+  <script src="./catalogue_parole.js?v=20261231b"></script>
   <script>
     (function () {
       const data = window.GROUPES_PAROLE_CATALOGUE || [];
@@ -757,7 +804,8 @@
       }
 
       function renderConducteurHtml(item) {
-        let html = `
+        const hasDetailedStep1 = item.deroule && item.deroule[0] && item.deroule[0].sousEtapes;
+        let html = hasDetailedStep1 ? "" : `
           <div class="callout callout-primary">
             <strong>🎙️ Phrase d'ouverture conseillée :</strong><br/>
             ${escapeHtml(item.phraseOuverture)}
@@ -769,6 +817,21 @@
         html += (item.deroule || []).map(step => {
           const timing = durationMode === "60" ? step.temps60 : step.temps45;
           let inner = "";
+          if (step.sousEtapes) {
+            inner += `<div class="substep-grid">` + step.sousEtapes.map(se => {
+              const seTime = durationMode === "60" ? se.duree60 : se.duree45;
+              return `
+                <div class="substep-box">
+                  <div class="substep-head">
+                    <h4>${escapeHtml(se.titre)}</h4>
+                    <span class="substep-time">${escapeHtml(seTime)}</span>
+                  </div>
+                  <p class="substep-verbatim">${escapeHtml(se.verbatim)}</p>
+                  <p class="substep-repere">🩺 Repère animateur : ${escapeHtml(se.repere)}</p>
+                </div>
+              `;
+            }).join("") + `</div>`;
+          }
           if (step.actions) {
             inner += `<ul class="clean-list">${step.actions.map(a => `<li>${escapeHtml(a)}</li>`).join("")}</ul>`;
           }

@@ -47,15 +47,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « On ne lit pas la notice de l'extincteur quand la cuisine est déjà en feu. Aujourd'hui, tranquillement et à froid, on échange sur nos “voyants orange” — ces petits signes qui montrent que ça commence à tanguer — et sur ce qui aide à réagir avant le voyant rouge. »
-- **Brise-glace :** « Chez vous, qui remarque en premier que vous commencez à fatiguer ou à vous tendre : vous-même, votre sommeil, ou un proche ? »
-
-### 1. Accueil, cadre & métaphore du feu tricolore (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Cadrer le travail « à froid » et empêcher le récit cru des crises aiguës.*
 
-- Rappeler les 5 règles du cadre + préciser qu'on ne détaille pas les scènes de crise grave, mais qu'on se concentre sur les signes d'avant et les appuis.
-- Prononcer la phrase d'ouverture.
-- Brise-glace : qui repère les premiers signes chez vous ?
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. On ne lit pas la notice de l'extincteur quand la cuisine est déjà en feu. Aujourd'hui, tranquillement et à froid, on échange sur nos “voyants orange” — ces petits signes qui montrent que ça commence à tanguer — et sur ce qui aide à réagir avant le voyant rouge. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Ajouter une précision sécurisante : on travaille à froid sur les signes d'avant (voyants orange) et les appuis, sans entrer dans les détails crus de crises graves ou de passages à l'acte.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté des pensées aujourd'hui : est-ce plutôt clair et posé, un peu encombré, ou plutôt en zone orange ? … » « Et pour ouvrir notre échange en douceur : Chez vous, qui remarque en premier que vous commencez à fatiguer ou à vous tendre : vous-même, votre sommeil, ou un proche ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. Identifier ses « voyants orange » (`10 – 25 min (15 min)` | 45 min : `07 – 18 min (11 min)`)
 *Objectif : Explorer la grande variété des signes précoces (corps, sommeil, pensées, comportements).*

@@ -47,15 +47,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « Quand on ne va pas bien, nos proches veulent parfois tellement nous aider qu'ils nous lancent des phrases qui font mal — ou alors ils n'osent plus rien dire du tout. Aujourd'hui on parle de ce qui nous agace, mais surtout de ce qui nous aide vraiment de la part de notre entourage. »
-- **Brise-glace :** « Quelle est la phrase “bien intentionnée” mais maladroite que vous avez déjà entendue trop souvent ? »
-
-### 1. Accueil, cadre & florilège des maladresses (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Libérer la parole avec un peu de complicité et de reconnaissance mutuelle.*
 
-- Rappeler les 5 règles du cadre.
-- Prononcer la phrase d'ouverture.
-- Brise-glace : les phrases maladroites entendues trop souvent.
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. Quand on ne va pas bien, nos proches veulent parfois tellement nous aider qu'ils nous lancent des phrases qui font mal — ou alors ils n'osent plus rien dire du tout. Aujourd'hui on parle de ce qui nous agace, mais surtout de ce qui nous aide vraiment de la part de notre entourage. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Ton chaleureux, non scolaire : le cadre sert à protéger la liberté de chacun, pas à imposer une discipline.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et dans la tête en arrivant ici : plutôt apaisé, fatigué, ou occupé par des échanges récents avec l'entourage ? … » « Et pour ouvrir notre échange en douceur : Quelle est la phrase “bien intentionnée” mais maladroite que vous avez déjà entendue trop souvent ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. Pourquoi c'est si dur de se comprendre ? (`10 – 25 min (15 min)` | 45 min : `07 – 18 min (11 min)`)
 *Objectif : Explorer le décalage entre ce qu'on vit à l'intérieur et ce que l'entourage imagine.*

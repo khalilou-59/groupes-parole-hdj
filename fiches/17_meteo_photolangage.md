@@ -48,15 +48,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « Parfois, répondre à “comment allez-vous ?” est presque impossible tant il y a de choses mélangées — ou au contraire du flou. Aujourd'hui, on s'appuie sur des images : chacun choisit en silence une photo qui lui parle, sans chercher à bien faire. »
-- **Brise-glace :** « Juste en regardant les images étalées, laissez votre regard se poser sur celle qui attire votre attention en premier — même sans savoir tout de suite pourquoi. »
-
-### 1. Accueil, cadre & consigne simple (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Rassurer tout le monde : il n'y a ni bonne ni mauvaise image.*
 
-- Rappeler les 5 règles du cadre (notamment droit de dire juste un mot).
-- Prononcer la phrase d'ouverture.
-- Donner la consigne : « Choisissez 1 image qui évoque comment vous vous sentez en ce moment (ou votre semaine). »
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. Parfois, répondre à “comment allez-vous ?” est presque impossible tant il y a de choses mélangées — ou au contraire du flou. Aujourd'hui, on s'appuie sur des images : chacun choisit en silence une photo qui lui parle, sans chercher à bien faire. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Rassurer d'emblée : il n'y a ni bonne ni mauvaise photo, et chacun est libre de dire juste un mot ou simplement de montrer son image sans parler.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté des pensées aujourd'hui : plutôt calme, mélangé, flou ou chargé ? Pas besoin d'avoir les mots exacts, les images vont justement nous aider. » « Et pour ouvrir notre échange en douceur : Juste en regardant les images étalées, laissez votre regard se poser sur celle qui attire votre attention en premier — même sans savoir tout de suite pourquoi. »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. Choix silencieux des images (`10 – 15 min (5 min)` | 45 min : `07 – 11 min (4 min)`)
 *Objectif : Laisser à chacun le temps calme de parcourir la table sans pression.*

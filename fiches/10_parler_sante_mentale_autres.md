@@ -48,15 +48,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « Quand on a une jambe cassée, tout le monde comprend sans qu'on ait besoin d'expliquer. Pour la santé mentale, c'est souvent plus délicat : on ne sait pas toujours quoi dire, à qui, ni jusqu'où. Aujourd'hui on partage nos expériences — sans aucune obligation de tout dire à tout le monde. »
-- **Brise-glace :** « Face à la question banale “tu fais quoi de tes journées en ce moment ?”, qu'est-ce que ça vous fait à l'intérieur ? »
-
-### 1. Accueil, cadre & la question piège du quotidien (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Entrer par une situation que presque tout le monde a déjà vécue.*
 
-- Rappeler les 5 règles du cadre (insister sur la confidentialité).
-- Prononcer la phrase d'ouverture.
-- Brise-glace autour de la question « Tu fais quoi en ce moment ? ».
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. Quand on a une jambe cassée, tout le monde comprend sans qu'on ait besoin d'expliquer. Pour la santé mentale, c'est souvent plus délicat : on ne sait pas toujours quoi dire, à qui, ni jusqu'où. Aujourd'hui on partage nos expériences — sans aucune obligation de tout dire à tout le monde. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Insister sur la confidentialité absolue et le droit de ne partager que ce qu'on souhaite : ici non plus, personne n'est obligé de se dévoiler.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté des pensées en arrivant ici : plutôt serein, curieux, ou un peu sur la réserve ? … » « Et pour ouvrir notre échange en douceur : Face à la question banale “tu fais quoi de tes journées en ce moment ?”, qu'est-ce que ça vous fait à l'intérieur ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. Entre poids du secret et peur du jugement (`10 – 25 min (15 min)` | 45 min : `07 – 18 min (11 min)`)
 *Objectif : Nommer le dilemme sans culpabiliser ni le silence ni le besoin de dire.*

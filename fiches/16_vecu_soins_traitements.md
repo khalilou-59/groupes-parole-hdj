@@ -49,15 +49,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « Prendre un traitement ou venir en soins régulièrement, ce n'est presque jamais tout blanc ou tout noir : ça peut aider, et en même temps agacer, fatiguer ou poser des questions. Ici, on ne donne aucun avis médical sur les ordonnances, mais on peut parler librement de ce qu'on ressent face à tout ça. »
-- **Brise-glace :** « Si votre rapport actuel aux soins était une image (une béquille, une ceinture de sécurité, un sac à dos lourd, un parapluie…), laquelle vous parlerait le plus ? »
-
-### 1. Accueil, cadre renforcé & métaphore des soins (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Garantir la sécurité médicale et autoriser la sincérité sans tabou.*
 
-- Rappeler les 5 règles du cadre en insistant fermement sur : zéro conseil de médicament ou d'arrêt entre participants.
-- Prononcer la phrase d'ouverture.
-- Brise-glace autour des images (béquille, parapluie, sac à dos, lunettes...).
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. Prendre un traitement ou venir en soins régulièrement, ce n'est presque jamais tout blanc ou tout noir : ça peut aider, et en même temps agacer, fatiguer ou poser des questions. Ici, on ne donne aucun avis médical sur les ordonnances, mais on peut parler librement de ce qu'on ressent face à tout ça. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* INSISTER FERMEMENT sur la règle 4 : ici on peut exprimer librement ses doutes, ses contraintes ou ce qui aide, mais zéro conseil d'arrêt ou de changement de dose entre participants — tout ajustement se voit avec le prescripteur.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté des pensées en arrivant ici : plutôt ouvert, fatigué, ou avec des questions qui tournent autour du suivi ? … » « Et pour ouvrir notre échange en douceur : Si votre rapport actuel aux soins était une image (une béquille, une ceinture de sécurité, un sac à dos lourd, un parapluie…), laquelle vous parlerait le plus ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. L'ambivalence : entre soutien et contraintes (`10 – 26 min (16 min)` | 45 min : `07 – 19 min (12 min)`)
 *Objectif : Permettre d'exprimer librement les deux faces du parcours de soins.*

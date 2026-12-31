@@ -47,15 +47,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « Être seul ne veut pas toujours dire se sentir seul — et on peut aussi se sentir très seul au milieu d'une foule. Aujourd'hui on explore la frontière entre le calme qui ressource et la solitude qui pèse. »
-- **Brise-glace :** « Sur une échelle imaginaire entre “besoin de bulle seul” et “besoin de compagnie”, où vous sentez-vous le plus souvent ces temps-ci ? »
-
-### 1. Accueil, cadre & météo du lien (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Nuancer dès le début le mot « solitude ».*
 
-- Rappeler les 5 règles du cadre.
-- Prononcer la phrase d'ouverture.
-- Brise-glace : plutôt besoin de bulle ou besoin de compagnie en ce moment ?
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. Être seul ne veut pas toujours dire se sentir seul — et on peut aussi se sentir très seul au milieu d'une foule. Aujourd'hui on explore la frontière entre le calme qui ressource et la solitude qui pèse. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Ton chaleureux, non scolaire : le cadre sert à protéger la liberté de chacun, pas à imposer une discipline.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté des pensées aujourd'hui : plutôt calme, tourné vers l'intérieur, ou avec envie d'échanger un peu ? … » « Et pour ouvrir notre échange en douceur : Sur une échelle imaginaire entre “besoin de bulle seul” et “besoin de compagnie”, où vous sentez-vous le plus souvent ces temps-ci ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. La bulle qui protège vs le mur qui isole (`10 – 25 min (15 min)` | 45 min : `07 – 18 min (11 min)`)
 *Objectif : Identifier le point de bascule personnel entre repos seul et isolement pesant.*

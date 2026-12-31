@@ -49,15 +49,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « Souvent, on dit “ça va” avec la tête alors que la mâchoire est serrée, les épaules sont montées aux oreilles ou l'estomac est noué. Aujourd'hui, on explore comment notre corps nous envoie des messages avant même qu'on mette des mots dessus. »
-- **Brise-glace :** « Sans rien forcer, là tout de suite, si vous scannez vos épaules, votre mâchoire ou votre ventre : est-ce plutôt relâché, neutre ou un peu tendu ? »
-
-### 1. Accueil, cadre & prise de contact simple (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Installer le cadre et amener doucement l'attention vers le ressenti corporel sans inconfort.*
 
-- Rappeler les 5 règles du cadre.
-- Introduire le thème avec la phrase d'ouverture.
-- Brise-glace rapide (yeux ouverts, sans obligation) : repérer une zone relâchée ou tendue.
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. Souvent, on dit “ça va” avec la tête alors que la mâchoire est serrée, les épaules sont montées aux oreilles ou l'estomac est noué. Aujourd'hui, on explore comment notre corps nous envoie des messages avant même qu'on mette des mots dessus. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Préciser aussi qu'on reste les yeux ouverts et sans aucun exercice corporel imposé : chacun observe seulement ce qui est confortable pour lui.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté de la tête aujourd'hui : est-ce que vos pensées sont plutôt calmes, chargées, ou en pilote automatique ? … » « Et pour ouvrir notre échange en douceur : Sans rien forcer, là tout de suite, si vous scannez vos épaules, votre mâchoire ou votre ventre : est-ce plutôt relâché, neutre ou un peu tendu ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. Cartographie collective : les « voyants » du corps (`10 – 25 min (15 min)` | 45 min : `07 – 18 min (11 min)`)
 *Objectif : Visualiser au tableau la diversité et la normalité des signaux somatiques.*

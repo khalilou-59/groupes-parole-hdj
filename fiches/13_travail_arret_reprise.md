@@ -47,15 +47,24 @@
 
 ## 4. Déroulé minuté (60 min / variante 45 min)
 
-- **Phrase d'ouverture :** « Dans notre société, la première question qu'on pose à quelqu'un c'est “qu'est-ce que tu fais dans la vie ?”. Quand on est en arrêt, en reconversion ou sans emploi pour raisons de santé, cette question touche vite l'identité. Aujourd'hui on en parle librement, sans pression. »
-- **Brise-glace :** « Aujourd'hui, le mot “travail” évoque plutôt chez vous de l'envie, de l'appréhension, du soulagement d'en être loin, ou un mélange des trois ? »
-
-### 1. Accueil, cadre & météo autour du mot « travail » (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
+### 1. Accueil, cadre, météo & pensées (`00 – 10 min (10 min)` | 45 min : `00 – 07 min (7 min)`)
 *Objectif : Accueillir toutes les situations (arrêt, reprise, reconversion, invalidité, recherche) à égalité.*
 
-- Rappeler les 5 règles du cadre.
-- Prononcer la phrase d'ouverture.
-- Brise-glace : envie, appréhension, soulagement ou mélange ?
+#### 👋 1A. Accueil & présentation du thème (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Bonjour à toutes et à tous, bienvenue et merci d'être présents aujourd'hui. On se retrouve pour notre groupe de parole de [60 / 45] minutes — on terminera à [heure exacte]. Dans notre société, la première question qu'on pose à quelqu'un c'est “qu'est-ce que tu fais dans la vie ?”. Quand on est en arrêt, en reconversion ou sans emploi pour raisons de santé, cette question touche vite l'identité. Aujourd'hui on en parle librement, sans pression. »
+- *Repère animateur :* Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et annoncer le thème simplement.
+
+#### 🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min 30`)
+- **Discours repère :** « Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »
+- *Repère animateur :* Ton chaleureux, non scolaire : le cadre sert à protéger la liberté de chacun, pas à imposer une discipline.
+
+#### 🌤️ 1C. Météo intérieure (corps & émotions) (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- *Repère animateur :* Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme.
+
+#### 💭 1D. Météo des pensées & entrée dans le thème (`~3 min` | 45 min : `~2 min`)
+- **Discours repère :** « Et du côté des pensées aujourd'hui : plutôt tranquille, ou avec pas mal de questions en tête sur la suite ? … » « Et pour ouvrir notre échange en douceur : Aujourd'hui, le mot “travail” évoque plutôt chez vous de l'envie, de l'appréhension, du soulagement d'en être loin, ou un mélange des trois ? »
+- *Repère animateur :* Faire le lien naturel entre l'état mental du moment (pensées calmes, en boucle, chargées ou floues) et le brise-glace du thème, puis enchaîner sur le Temps 2.
 
 ### 2. Identité et arrêt : qui suis-je sans mon poste ? (`10 – 26 min (16 min)` | 45 min : `07 – 19 min (12 min)`)
 *Objectif : Mettre des mots sur le vide, la culpabilité ou le soulagement liés à l'arrêt.*
