@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Bibliothèque Groupes de Parole — HDJ Santé Mentale</title>
+  <style>
+    :root {
+      --bg: #f7f6fb;
+      --surface: #ffffff;
+      --surface-soft: #f2f0f9;
+      --border: #dfdceb;
+      --text: #1c1929;
+      --muted: #5a5570;
+      --primary: #6d28d9;
+      --primary-hover: #5b21b6;
+      --primary-soft: #f5f3ff;
+      --primary-border: #ddd6fe;
+      --ok-bg: #ecfdf5;
+      --ok-text: #065f46;
+      --ok-border: #a7f3d0;
+      --warn-bg: #fffbeb;
+      --warn-text: #92400e;
+      --warn-border: #fde68a;
+      --alert-bg: #fef2f2;
+      --alert-text: #991b1b;
+      --alert-border: #fecaca;
+      --info-bg: #eff6ff;
+      --info-text: #1e40af;
+      --info-border: #bfdbfe;
+      --radius: 12px;
+      --shadow: 0 2px 10px rgba(30, 20, 60, 0.05);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    header.app-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      margin-bottom: 24px;
+    }
+
+    .header-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: var(--surface-soft); text-decoration: none; }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); color: #fff; }
+    .btn-soft {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+    .btn-soft:hover { background: #ede9fe; }
+
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1 1 260px;
+      padding: 10px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      font-size: 14px;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .search-input:focus { outline: 2px solid var(--primary-border); border-color: var(--primary); background: #fff; }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .chip {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip:hover { border-color: var(--primary); color: var(--primary); }
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .stats-bar {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(335px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(30, 20, 60, 0.08);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .num-pill {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+    .badge-ok { background: var(--ok-bg); color: var(--ok-text); border-color: var(--ok-border); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-text); border-color: var(--warn-border); }
+    .badge-alert { background: var(--alert-bg); color: var(--alert-text); border-color: var(--alert-border); }
+    .badge-info { background: var(--info-bg); color: var(--info-text); border-color: var(--info-border); }
+    .badge-neutral { background: var(--surface-soft); color: var(--muted); border-color: var(--border); }
+
+    .card h2 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+    .card-axe {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-top: 3px;
+    }
+    .card-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .card-resume {
+      margin: 0;
+      font-size: 14px;
+      color: #363147;
+      flex: 1;
+    }
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--surface-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+    }
+    .tag:hover { background: var(--primary-soft); color: var(--primary); }
+
+    .pont-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--info-text);
+      background: var(--info-bg);
+      border: 1px solid var(--info-border);
+      padding: 4px 10px;
+      border-radius: 8px;
+      width: fit-content;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Vue Détail */
+    .detail-wrap { display: none; }
+    .detail-wrap.active { display: block; }
+    .library-wrap.hidden { display: none; }
+
+    .detail-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .detail-hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .detail-hero h2 { margin: 8px 0 6px; font-size: 24px; }
+    .detail-hero .sub { margin: 0 0 12px; color: var(--muted); }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .meta-item strong { display: block; color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 2px; }
+
+    .causal-strip {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 9px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      font-size: 13.5px;
+      color: #2e1065;
+    }
+    .causal-strip strong { color: var(--primary); }
+
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .duration-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 3px;
+    }
+    .duration-toggle button {
+      border: none;
+      background: transparent;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .duration-toggle button.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .step-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+      background: #fcfbff;
+    }
+    .step-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .step-head h3 { margin: 0; font-size: 16.5px; }
+    .time-pill {
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .step-obj {
+      font-size: 13px;
+      color: var(--muted);
+      font-style: italic;
+      margin: 0 0 10px;
+    }
+
+    .axe-box {
+      background: var(--surface);
+      border-left: 4px solid var(--primary);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+    .axe-box h4 { margin: 0 0 6px; font-size: 15px; }
+    .tableau-note {
+      font-size: 13px;
+      background: var(--surface-soft);
+      padding: 6px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      color: #363147;
+    }
+
+    ul.clean-list {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    ul.clean-list li { margin-bottom: 6px; }
+
+    .callout {
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    .callout-primary { background: var(--primary-soft); border-color: var(--primary-border); color: #2e1065; }
+    .callout-info { background: var(--info-bg); border-color: var(--info-border); color: #1e3a8a; }
+    .callout-warn { background: var(--warn-bg); border-color: var(--warn-border); color: #78350f; }
+    .callout-alert { background: var(--alert-bg); border-color: var(--alert-border); color: #7f1d1d; }
+    .callout-ok { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); }
+
+    .section-title {
+      margin: 18px 0 10px;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-title:first-child { margin-top: 0; }
+
+    /* Modal Cadre */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 15, 35, 0.5);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      max-width: 660px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .modal-head h2 { margin: 0; font-size: 20px; }
+
+    .print-only-sections { display: none; }
+
+    @media print {
+      body { background: #fff; font-size: 11.5px; line-height: 1.4; }
+      header.app-header, .detail-top-bar, .tabs-bar, .no-print, .modal-backdrop { display: none !important; }
+      .container { max-width: 100%; padding: 0; }
+      .detail-hero, .panel, .step-card {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+        break-inside: avoid;
+      }
+      .print-only-sections { display: block !important; margin-top: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <h1>🗣️ Bibliothèque Groupes de Parole <span style="font-weight:400; color:var(--muted); font-size:15px;">· HDJ Santé Mentale</span></h1>
+        <p>19 thèmes transdiagnostiques + conducteurs prêts à animer (45 ou 60 min) — hors ETP formel · zéro donnée patient</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-soft" id="btnRandom" title="Choisir un thème au hasard dans le filtre actif">🎲 Piocher un thème</button>
+        <button class="btn" id="btnCadre" title="Afficher les règles du cadre de sécurité">🛡️ Cadre du groupe</button>
+        <a class="btn" href="https://khalilou-59.github.io/etp-hdj/">🛡️ ETP</a>
+        <a class="btn" href="https://khalilou-59.github.io/docu-debats-hdj/">🎬 Docu-Débats</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- VUE BIBLIOTHÈQUE -->
+    <section id="libraryView" class="library-wrap">
+      <div class="toolbar">
+        <div class="search-row">
+          <input id="searchInput" class="search-input" type="search" placeholder="Rechercher un thème, un mot-clé, un besoin (ex : fatigue, limites, colère, sommeil, travail, photolangage)..." />
+          <select id="expositionSelect" class="btn" aria-label="Filtrer par exposition émotionnelle">
+            <option value="all">Exposition : Toutes</option>
+            <option value="Doux (porte d'entrée)">Doux (porte d'entrée)</option>
+            <option value="Modéré">Modéré</option>
+            <option value="Engageant">Engageant</option>
+          </select>
+          <select id="vigilanceSelect" class="btn" aria-label="Filtrer par vigilance HDJ">
+            <option value="all">Vigilance HDJ : Toutes</option>
+            <option value="Faible">Faible</option>
+            <option value="Modéré">Modéré</option>
+            <option value="Élevé">Élevé</option>
+          </select>
+          <button class="btn" id="btnReset" title="Réinitialiser les filtres">↺ Réinitialiser</button>
+        </div>
+        <div id="axeChips" class="chips"></div>
+      </div>
+
+      <div class="stats-bar">
+        <span id="resultsCount"></span>
+        <span>💡 Astuce : filtrez sur « Doux » les jours de fatigue de groupe, ou cliquez sur 🎲 pour piocher dans votre sélection.</span>
+      </div>
+
+      <div id="cardsGrid" class="grid"></div>
+    </section>
+
+    <!-- VUE DÉTAIL / CONDUCTEUR -->
+    <section id="detailView" class="detail-wrap">
+      <div class="detail-top-bar">
+        <button class="btn" id="btnBack">← Retour à la bibliothèque</button>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+          <a id="btnPontHdj" class="btn btn-soft" href="#" target="_blank" rel="noopener noreferrer" style="display:none;"></a>
+          <button class="btn btn-primary" id="btnPrint">🖨️ Imprimer la fiche A4</button>
+        </div>
+      </div>
+
+      <div id="detailHero" class="detail-hero"></div>
+
+      <div class="tabs-bar">
+        <div class="tabs" id="detailTabs">
+          <button class="tab-btn active" data-tab="conducteur">📋 Conducteur minuté</button>
+          <button class="tab-btn" data-tab="clinique">🎯 Repères &amp; Posture</button>
+          <button class="tab-btn" data-tab="vigilances">⚠️ Vigilances &amp; Plan B</button>
+          <button class="tab-btn" data-tab="cadre">🧰 Préparation &amp; Cadre</button>
+        </div>
+        <div class="duration-toggle" title="Adapter le minutage du conducteur">
+          <button id="dur60" class="active">Format 60 min</button>
+          <button id="dur45">Format 45 min</button>
+        </div>
+      </div>
+
+      <div id="detailPanel" class="panel"></div>
+      <div id="printExtras" class="print-only-sections"></div>
+    </section>
+  </main>
+
+  <!-- MODAL CADRE -->
+  <div id="cadreModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cadreModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="cadreModalTitle">🛡️ Cadre sécurisant du Groupe de Parole</h2>
+        <button class="btn" id="btnCloseCadre">✕ Fermer</button>
+      </div>
+      <div id="cadreModalBody"></div>
+    </div>
+  </div>
+
+  <script src="./catalogue_parole.js?v=20261231a"></script>
+  <script>
+    (function () {
+      const data = window.GROUPES_PAROLE_CATALOGUE || [];
+      const cadre = window.GROUPES_PAROLE_CADRE || { titre: "", regles: [], sasCloture: "" };
+
+      let activeAxe = "Tous les axes";
+      let searchQuery = "";
+      let expositionFilter = "all";
+      let vigilanceFilter = "all";
+      let currentItem = null;
+      let activeTab = "conducteur";
+      let durationMode = "60";
+
+      const libraryView = document.getElementById("libraryView");
+      const detailView = document.getElementById("detailView");
+      const cardsGrid = document.getElementById("cardsGrid");
+      const axeChips = document.getElementById("axeChips");
+      const resultsCount = document.getElementById("resultsCount");
+      const searchInput = document.getElementById("searchInput");
+      const expositionSelect = document.getElementById("expositionSelect");
+      const vigilanceSelect = document.getElementById("vigilanceSelect");
+      const detailHero = document.getElementById("detailHero");
+      const detailPanel = document.getElementById("detailPanel");
+      const printExtras = document.getElementById("printExtras");
+      const btnPontHdj = document.getElementById("btnPontHdj");
+      const cadreModal = document.getElementById("cadreModal");
+      const cadreModalBody = document.getElementById("cadreModalBody");
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function badgeClass(level) {
+        if (level === "ok") return "badge-ok";
+        if (level === "warn") return "badge-warn";
+        if (level === "alert") return "badge-alert";
+        return "badge-neutral";
+      }
+
+      function getAllAxes() {
+        const counts = new Map();
+        data.forEach(item => {
+          counts.set(item.axe, (counts.get(item.axe) || 0) + 1);
+        });
+        const list = [{ label: "Tous les axes", count: data.length }];
+        counts.forEach((count, label) => list.push({ label, count }));
+        return list;
+      }
+
+      function renderAxes() {
+        axeChips.innerHTML = getAllAxes().map(ax => `
+          <button class="chip ${ax.label === activeAxe ? "active" : ""}" data-axe="${escapeHtml(ax.label)}">
+            ${escapeHtml(ax.label)} (${ax.count})
+          </button>
+        `).join("");
+        axeChips.querySelectorAll(".chip").forEach(btn => {
+          btn.addEventListener("click", () => {
+            activeAxe = btn.dataset.axe;
+            renderAxes();
+            renderCards();
+          });
+        });
+      }
+
+      function getFiltered() {
+        const q = searchQuery.trim().toLowerCase();
+        return data.filter(item => {
+          const matchAxe = activeAxe === "Tous les axes" || item.axe === activeAxe;
+          const matchExp = expositionFilter === "all" || item.exposition === expositionFilter;
+          const matchVig = vigilanceFilter === "all" || item.vigilance === vigilanceFilter;
+          const haystack = [
+            item.numero, item.titre, item.sousTitre, item.axe, item.publicIdeal,
+            item.resume, item.chaineCausale, item.phraseOuverture, item.briseGlace,
+            ...(item.tags || [])
+          ].join(" ").toLowerCase();
+          const matchQ = !q || haystack.includes(q);
+          return matchAxe && matchExp && matchVig && matchQ;
+        });
+      }
+
+      function renderCards() {
+        const list = getFiltered();
+        resultsCount.textContent = `${list.length} thème${list.length > 1 ? "s" : ""} affiché${list.length > 1 ? "s" : ""} sur ${data.length}`;
+        if (!list.length) {
+          cardsGrid.innerHTML = `<div class="card"><p>Aucun thème ne correspond à ce filtre. Essayez un autre mot-clé ou cliquez sur « Réinitialiser ».</p></div>`;
+          return;
+        }
+        cardsGrid.innerHTML = list.map(item => `
+          <article class="card">
+            <div class="card-top">
+              <span class="num-pill">Thème #${escapeHtml(item.numero)}</span>
+              <div class="badges">
+                <span class="badge ${badgeClass(item.expositionNiveau)}">${escapeHtml(item.exposition)}</span>
+                <span class="badge ${badgeClass(item.vigilanceNiveau)}">Vigilance : ${escapeHtml(item.vigilance)}</span>
+              </div>
+            </div>
+            <div>
+              <h2>${escapeHtml(item.titre)}</h2>
+              <div class="card-axe">${escapeHtml(item.axe)}</div>
+              <div class="card-meta">${escapeHtml(item.publicIdeal)}</div>
+            </div>
+            <p class="card-resume">${escapeHtml(item.resume)}</p>
+            ${item.pontHdj ? `<a class="pont-pill" href="${escapeHtml(item.pontHdj.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.pontHdj.label)} ↗</a>` : ""}
+            <div class="card-tags">
+              ${(item.tags || []).map(t => `<button type="button" class="tag" data-tag="${escapeHtml(t)}" title="Filtrer sur ${escapeHtml(t)}">#${escapeHtml(t)}</button>`).join("")}
+            </div>
+            <div class="card-footer">
+              <span class="card-meta">⏱️ ${escapeHtml(item.dureeSeance)}</span>
+              <button class="btn btn-primary open-btn" data-id="${escapeHtml(item.id)}">Ouvrir le conducteur →</button>
+            </div>
+          </article>
+        `).join("");
+
+        cardsGrid.querySelectorAll(".open-btn").forEach(btn => {
+          btn.addEventListener("click", () => openDetail(btn.dataset.id));
+        });
+        cardsGrid.querySelectorAll(".tag").forEach(btn => {
+          btn.addEventListener("click", () => {
+            searchQuery = btn.dataset.tag;
+            searchInput.value = searchQuery;
+            renderCards();
+          });
+        });
+      }
+
+      function renderConducteurHtml(item) {
+        let html = `
+          <div class="callout callout-primary">
+            <strong>🎙️ Phrase d'ouverture conseillée :</strong><br/>
+            ${escapeHtml(item.phraseOuverture)}
+          </div>
+          <div class="callout callout-ok">
+            <strong>❄️ Brise-glace léger (2 min) :</strong> ${escapeHtml(item.briseGlace)}
+          </div>
+        `;
+        html += (item.deroule || []).map(step => {
+          const timing = durationMode === "60" ? step.temps60 : step.temps45;
+          let inner = "";
+          if (step.actions) {
+            inner += `<ul class="clean-list">${step.actions.map(a => `<li>${escapeHtml(a)}</li>`).join("")}</ul>`;
+          }
+          if (step.axes) {
+            inner += step.axes.map(ax => `
+              <div class="axe-box">
+                <h4>${escapeHtml(ax.titre)}</h4>
+                <div class="tableau-note"><strong>Repères au tableau :</strong> ${escapeHtml(ax.tableau)}</div>
+                <ul class="clean-list">${ax.questions.map(q => `<li>💬 ${escapeHtml(q)}</li>`).join("")}</ul>
+              </div>
+            `).join("");
+          }
+          return `
+            <div class="step-card">
+              <div class="step-head">
+                <h3>${escapeHtml(step.etape)}</h3>
+                <span class="time-pill">${escapeHtml(timing)}</span>
+              </div>
+              <p class="step-obj">Objectif : ${escapeHtml(step.objectif)}</p>
+              ${inner}
+            </div>
+          `;
+        }).join("");
+        return html;
+      }
+
+      function renderCliniqueHtml(item) {
+        return `
+          <div class="callout callout-primary">
+            <strong>🔗 Chaîne causale clinique :</strong><br/>
+            ${escapeHtml(item.chaineCausale)}
+          </div>
+          <h3 class="section-title">🎯 Objectifs thérapeutiques du groupe</h3>
+          <ul class="clean-list">
+            ${(item.objectifsTherapeutiques || []).map(o => `<li>${escapeHtml(o)}</li>`).join("")}
+          </ul>
+          <h3 class="section-title">🩺 Posture &amp; repères d'animation</h3>
+          <ul class="clean-list">
+            ${(item.postureAnimateur || []).map(p => `<li>${escapeHtml(p)}</li>`).join("")}
+          </ul>
+        `;
+      }
+
+      function renderVigilancesHtml(item) {
+        const cls = item.vigilanceNiveau === "alert" ? "callout-alert" : (item.vigilanceNiveau === "warn" ? "callout-warn" : "callout-ok");
+        return `
+          <div class="callout ${cls}">
+            <strong>Niveau de vigilance HDJ : ${escapeHtml(item.vigilance)}</strong> — À confronter à la composition clinique de votre groupe du jour avant la séance (privilégier la co-animation en binôme dès qu'un thème est Modéré ou Engageant).
+          </div>
+          <h3 class="section-title">⚠️ Triggers, points de vigilance &amp; recadrages</h3>
+          <ul class="clean-list">
+            ${(item.vigilances || []).map(v => `<li>${escapeHtml(v)}</li>`).join("")}
+          </ul>
+          <h3 class="section-title">🛟 Plan B (en cas de silence ou de blocage)</h3>
+          <div class="callout callout-info">${escapeHtml(item.planB)}</div>
+        `;
+      }
+
+      function renderCadreHtml(item) {
+        return `
+          <h3 class="section-title">🧰 Checklist préparation (H-10 min)</h3>
+          <ul class="clean-list" style="margin-bottom:16px;">
+            ${(item.checklist || []).map(c => `<li>${escapeHtml(c)}</li>`).join("")}
+          </ul>
+          <h3 class="section-title">🎨 Variante médiatisée (si la parole directe bloque)</h3>
+          <div class="callout callout-ok">${escapeHtml(item.varianteMediation)}</div>
+          <h3 class="section-title">🛡️ ${escapeHtml(cadre.titre)}</h3>
+          <ul class="clean-list">
+            ${(cadre.regles || []).map(r => `<li>${escapeHtml(r)}</li>`).join("")}
+          </ul>
+          <div class="callout callout-warn" style="margin-top:14px;">
+            <strong>Sas de clôture :</strong> ${escapeHtml(cadre.sasCloture)}
+          </div>
+        `;
+      }
+
+      function renderDetailPanel() {
+        if (!currentItem) return;
+        if (activeTab === "conducteur") detailPanel.innerHTML = renderConducteurHtml(currentItem);
+        else if (activeTab === "clinique") detailPanel.innerHTML = renderCliniqueHtml(currentItem);
+        else if (activeTab === "vigilances") detailPanel.innerHTML = renderVigilancesHtml(currentItem);
+        else if (activeTab === "cadre") detailPanel.innerHTML = renderCadreHtml(currentItem);
+
+        // Pour l'impression A4, toujours inclure le conducteur + les vigilances/Plan B + les repères cliniques + le cadre
+        printExtras.innerHTML = `
+          <div class="panel" style="margin-top:14px;">
+            ${activeTab !== "conducteur" ? `<h3 class="section-title">📋 Conducteur (${durationMode} min)</h3>` + renderConducteurHtml(currentItem) : ""}
+            ${activeTab !== "vigilances" ? renderVigilancesHtml(currentItem) : ""}
+            ${activeTab !== "clinique" ? renderCliniqueHtml(currentItem) : ""}
+            ${activeTab !== "cadre" ? renderCadreHtml(currentItem) : ""}
+          </div>
+        `;
+      }
+
+      function openDetail(id) {
+        const found = data.find(i => i.id === id);
+        if (!found) return;
+        currentItem = found;
+        activeTab = "conducteur";
+        document.querySelectorAll("#detailTabs .tab-btn").forEach(b => {
+          b.classList.toggle("active", b.dataset.tab === activeTab);
+        });
+
+        if (found.pontHdj) {
+          btnPontHdj.style.display = "inline-flex";
+          btnPontHdj.href = found.pontHdj.url;
+          btnPontHdj.textContent = found.pontHdj.label + " ↗";
+        } else {
+          btnPontHdj.style.display = "none";
+        }
+
+        detailHero.innerHTML = `
+          <div class="badges" style="margin-bottom:6px;">
+            <span class="num-pill">Thème #${escapeHtml(found.numero)}</span>
+            <span class="badge ${badgeClass(found.expositionNiveau)}">Exposition : ${escapeHtml(found.exposition)}</span>
+            <span class="badge ${badgeClass(found.vigilanceNiveau)}">Vigilance HDJ : ${escapeHtml(found.vigilance)}</span>
+          </div>
+          <h2>${escapeHtml(found.titre)}</h2>
+          <p class="sub">${escapeHtml(found.sousTitre)}</p>
+          <div class="meta-grid">
+            <div class="meta-item"><strong>Axe clinique</strong>${escapeHtml(found.axe)}</div>
+            <div class="meta-item"><strong>Public conseillé</strong>${escapeHtml(found.publicIdeal)}</div>
+            <div class="meta-item"><strong>Durée séance</strong>${escapeHtml(found.dureeSeance)}</div>
+          </div>
+          <div class="causal-strip">
+            <strong>Chaîne causale :</strong> ${escapeHtml(found.chaineCausale)}
+          </div>
+        `;
+
+        libraryView.classList.add("hidden");
+        detailView.classList.add("active");
+        renderDetailPanel();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // Modal Cadre
+      cadreModalBody.innerHTML = `
+        <p style="margin-top:0; color:var(--muted);">Règles de sécurité psychique à poser systématiquement dans les 2 premières minutes de chaque groupe de parole :</p>
+        <ul class="clean-list" style="margin-bottom:16px;">
+          ${(cadre.regles || []).map(r => `<li>${escapeHtml(r)}</li>`).join("")}
+        </ul>
+        <div class="callout callout-warn">
+          <strong>Sas de clôture (5–10 min) :</strong> ${escapeHtml(cadre.sasCloture)}
+        </div>
+        <div class="callout callout-info" style="margin-bottom:0;">
+          <strong>Rappel cadre HDJ :</strong> un groupe de parole n'est pas un atelier ETP formel ni une consultation médicale individuelle. Privilégier la co-animation en binôme dès qu'un thème est <em>Modéré</em> ou <em>Engageant</em>.
+        </div>
+      `;
+
+      document.getElementById("btnCadre").addEventListener("click", () => cadreModal.classList.add("open"));
+      document.getElementById("btnCloseCadre").addEventListener("click", () => cadreModal.classList.remove("open"));
+      cadreModal.addEventListener("click", e => {
+        if (e.target === cadreModal) cadreModal.classList.remove("open");
+      });
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") cadreModal.classList.remove("open");
+      });
+
+      document.getElementById("btnBack").addEventListener("click", () => {
+        detailView.classList.remove("active");
+        libraryView.classList.remove("hidden");
+        currentItem = null;
+      });
+
+      document.getElementById("btnPrint").addEventListener("click", () => window.print());
+
+      document.getElementById("btnRandom").addEventListener("click", () => {
+        const pool = getFiltered();
+        const source = pool.length ? pool : data;
+        if (!source.length) return;
+        const pick = source[Math.floor(Math.random() * source.length)];
+        openDetail(pick.id);
+      });
+
+      document.getElementById("btnReset").addEventListener("click", () => {
+        activeAxe = "Tous les axes";
+        searchQuery = "";
+        expositionFilter = "all";
+        vigilanceFilter = "all";
+        searchInput.value = "";
+        expositionSelect.value = "all";
+        vigilanceSelect.value = "all";
+        renderAxes();
+        renderCards();
+      });
+
+      document.querySelectorAll("#detailTabs .tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeTab = btn.dataset.tab;
+          document.querySelectorAll("#detailTabs .tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+          renderDetailPanel();
+        });
+      });
+
+      document.getElementById("dur60").addEventListener("click", () => {
+        durationMode = "60";
+        document.getElementById("dur60").classList.add("active");
+        document.getElementById("dur45").classList.remove("active");
+        renderDetailPanel();
+      });
+
+      document.getElementById("dur45").addEventListener("click", () => {
+        durationMode = "45";
+        document.getElementById("dur45").classList.add("active");
+        document.getElementById("dur60").classList.remove("active");
+        renderDetailPanel();
+      });
+
+      searchInput.addEventListener("input", e => {
+        searchQuery = e.target.value;
+        renderCards();
+      });
+
+      expositionSelect.addEventListener("change", e => {
+        expositionFilter = e.target.value;
+        renderCards();
+      });
+
+      vigilanceSelect.addEventListener("change", e => {
+        vigilanceFilter = e.target.value;
+        renderCards();
+      });
+
+      renderAxes();
+      renderCards();
+    })();
+  </script>
+</body>
+</html>
