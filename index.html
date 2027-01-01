@@ -208,6 +208,80 @@
       transform: translateY(-2px);
       box-shadow: 0 8px 24px rgba(30, 20, 60, 0.08);
     }
+    .card.is-done {
+      border-color: var(--ok-border);
+      border-left: 4px solid #10b981;
+      background: linear-gradient(180deg, #f7fefa 0%, #ffffff 48%);
+    }
+    .done-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .card.is-done .done-row {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-text);
+    }
+    .done-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      margin: 0;
+    }
+    .done-toggle input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: #059669;
+      cursor: pointer;
+      margin: 0;
+    }
+    .done-date {
+      font-size: 11.5px;
+      opacity: 0.9;
+      white-space: nowrap;
+    }
+    .progress-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .progress-bar {
+      width: 110px;
+      height: 8px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: inline-block;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      background: #10b981;
+      border-radius: 999px;
+      transition: width 0.2s ease;
+    }
+    .btn-done-active {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-text);
+    }
+    .btn-done-active:hover { background: #d1fae5; }
+    .btn-clear-done {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 7px;
+    }
 
     .card-top {
       display: flex;
@@ -590,7 +664,7 @@
     <div class="header-inner">
       <div class="brand">
         <h1>🗣️ Bibliothèque Groupes de Parole <span style="font-weight:400; color:var(--muted); font-size:15px;">· HDJ Santé Mentale</span></h1>
-        <p>19 thèmes transdiagnostiques + conducteurs prêts à animer (45 ou 60 min) — hors ETP formel · zéro donnée patient</p>
+        <p id="headerSubtitle">30 thèmes transdiagnostiques + conducteurs prêts à animer (45 ou 60 min) — hors ETP formel · zéro donnée patient</p>
       </div>
       <div class="header-actions">
         <button class="btn btn-soft" id="btnRandom" title="Choisir un thème au hasard dans le filtre actif">🎲 Piocher un thème</button>
@@ -606,7 +680,12 @@
     <section id="libraryView" class="library-wrap">
       <div class="toolbar">
         <div class="search-row">
-          <input id="searchInput" class="search-input" type="search" placeholder="Rechercher un thème, un mot-clé, un besoin (ex : fatigue, limites, colère, sommeil, travail, photolangage)..." />
+          <input id="searchInput" class="search-input" type="search" placeholder="Rechercher un thème, un mot-clé, un besoin (ex : fatigue, écrans, limites, deuil, masking, sommeil)..." />
+          <select id="statutSelect" class="btn" aria-label="Filtrer par statut de réalisation">
+            <option value="all">Statut : Tous</option>
+            <option value="todo">À faire</option>
+            <option value="done">Déjà faits</option>
+          </select>
           <select id="expositionSelect" class="btn" aria-label="Filtrer par exposition émotionnelle">
             <option value="all">Exposition : Toutes</option>
             <option value="Doux (porte d'entrée)">Doux (porte d'entrée)</option>
@@ -625,8 +704,13 @@
       </div>
 
       <div class="stats-bar">
-        <span id="resultsCount"></span>
-        <span>💡 Astuce : filtrez sur « Doux » les jours de fatigue de groupe, ou cliquez sur 🎲 pour piocher dans votre sélection.</span>
+        <div class="progress-wrap">
+          <span id="resultsCount"></span>
+          <span id="doneProgress"></span>
+          <span class="progress-bar" aria-hidden="true"><span id="doneProgressFill" class="progress-bar-fill" style="width:0%"></span></span>
+          <button class="btn btn-clear-done" id="btnClearDone" style="display:none;" title="Décocher tous les thèmes marqués faits">Tout décocher</button>
+        </div>
+        <span>💡 Astuce : cochez vos thèmes réalisés (sauvegardé sur cet appareil, 0 donnée patient) et filtrez sur « À faire » avant de cliquer sur 🎲.</span>
       </div>
 
       <div id="cardsGrid" class="grid"></div>
@@ -637,6 +721,7 @@
       <div class="detail-top-bar">
         <button class="btn" id="btnBack">← Retour à la bibliothèque</button>
         <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+          <button class="btn no-print" id="btnDetailDone" type="button">☐ Marquer comme fait</button>
           <a id="btnPontHdj" class="btn btn-soft" href="#" target="_blank" rel="noopener noreferrer" style="display:none;"></a>
           <button class="btn btn-primary" id="btnPrint">🖨️ Imprimer la fiche A4</button>
         </div>
@@ -673,14 +758,69 @@
     </div>
   </div>
 
-  <script src="./catalogue_parole.js?v=20261231b"></script>
+  <script src="./catalogue_parole.js?v=20270101a"></script>
   <script>
     (function () {
       const data = window.GROUPES_PAROLE_CATALOGUE || [];
       const cadre = window.GROUPES_PAROLE_CADRE || { titre: "", regles: [], sasCloture: "" };
+      const STORAGE_KEY = "groupes_parole_hdj_faits_v1";
+
+      function loadDoneMap() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return {};
+          const parsed = JSON.parse(raw);
+          return parsed && typeof parsed === "object" ? parsed : {};
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function saveDoneMap(map) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+        } catch (e) {
+          // Stockage indisponible (navigation privée stricte) : silencieux
+        }
+      }
+
+      let doneMap = loadDoneMap();
+
+      function isDone(id) {
+        return Boolean(doneMap && doneMap[id]);
+      }
+
+      function getDoneDate(id) {
+        const val = doneMap && doneMap[id];
+        return typeof val === "string" ? val : "";
+      }
+
+      function formatDateFr(iso) {
+        if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return "";
+        const [y, m, d] = iso.split("-");
+        return `${d}/${m}/${y}`;
+      }
+
+      function todayIso() {
+        const now = new Date();
+        const y = now.getFullYear();
+        const m = String(now.getMonth() + 1).padStart(2, "0");
+        const d = String(now.getDate()).padStart(2, "0");
+        return `${y}-${m}-${d}`;
+      }
+
+      function toggleDone(id) {
+        if (isDone(id)) {
+          delete doneMap[id];
+        } else {
+          doneMap[id] = todayIso();
+        }
+        saveDoneMap(doneMap);
+      }
 
       let activeAxe = "Tous les axes";
       let searchQuery = "";
+      let statutFilter = "all";
       let expositionFilter = "all";
       let vigilanceFilter = "all";
       let currentItem = null;
@@ -692,7 +832,12 @@
       const cardsGrid = document.getElementById("cardsGrid");
       const axeChips = document.getElementById("axeChips");
       const resultsCount = document.getElementById("resultsCount");
+      const doneProgress = document.getElementById("doneProgress");
+      const doneProgressFill = document.getElementById("doneProgressFill");
+      const btnClearDone = document.getElementById("btnClearDone");
+      const btnDetailDone = document.getElementById("btnDetailDone");
       const searchInput = document.getElementById("searchInput");
+      const statutSelect = document.getElementById("statutSelect");
       const expositionSelect = document.getElementById("expositionSelect");
       const vigilanceSelect = document.getElementById("vigilanceSelect");
       const detailHero = document.getElementById("detailHero");
@@ -701,6 +846,11 @@
       const btnPontHdj = document.getElementById("btnPontHdj");
       const cadreModal = document.getElementById("cadreModal");
       const cadreModalBody = document.getElementById("cadreModalBody");
+      const headerSubtitle = document.getElementById("headerSubtitle");
+
+      if (headerSubtitle && data.length) {
+        headerSubtitle.textContent = `${data.length} thèmes transdiagnostiques + conducteurs prêts à animer (45 ou 60 min) — hors ETP formel · zéro donnée patient`;
+      }
 
       function escapeHtml(str) {
         return String(str || "")
@@ -742,31 +892,56 @@
         });
       }
 
+      function updateProgressBar() {
+        const total = data.length;
+        const doneCount = data.filter(item => isDone(item.id)).length;
+        const pct = total ? Math.round((doneCount / total) * 100) : 0;
+        doneProgress.textContent = `· ✅ ${doneCount} / ${total} faits (${pct} %)`;
+        doneProgressFill.style.width = `${pct}%`;
+        btnClearDone.style.display = doneCount > 0 ? "inline-flex" : "none";
+      }
+
+      function updateDetailDoneBtn() {
+        if (!currentItem) return;
+        const done = isDone(currentItem.id);
+        const dt = formatDateFr(getDoneDate(currentItem.id));
+        btnDetailDone.classList.toggle("btn-done-active", done);
+        btnDetailDone.textContent = done
+          ? `✅ Déjà fait${dt ? ` (${dt})` : ""}`
+          : "☐ Marquer comme fait";
+      }
+
       function getFiltered() {
         const q = searchQuery.trim().toLowerCase();
         return data.filter(item => {
           const matchAxe = activeAxe === "Tous les axes" || item.axe === activeAxe;
           const matchExp = expositionFilter === "all" || item.exposition === expositionFilter;
           const matchVig = vigilanceFilter === "all" || item.vigilance === vigilanceFilter;
+          const done = isDone(item.id);
+          const matchStatut = statutFilter === "all" || (statutFilter === "done" ? done : !done);
           const haystack = [
             item.numero, item.titre, item.sousTitre, item.axe, item.publicIdeal,
             item.resume, item.chaineCausale, item.phraseOuverture, item.briseGlace,
             ...(item.tags || [])
           ].join(" ").toLowerCase();
           const matchQ = !q || haystack.includes(q);
-          return matchAxe && matchExp && matchVig && matchQ;
+          return matchAxe && matchExp && matchVig && matchStatut && matchQ;
         });
       }
 
       function renderCards() {
         const list = getFiltered();
         resultsCount.textContent = `${list.length} thème${list.length > 1 ? "s" : ""} affiché${list.length > 1 ? "s" : ""} sur ${data.length}`;
+        updateProgressBar();
         if (!list.length) {
           cardsGrid.innerHTML = `<div class="card"><p>Aucun thème ne correspond à ce filtre. Essayez un autre mot-clé ou cliquez sur « Réinitialiser ».</p></div>`;
           return;
         }
-        cardsGrid.innerHTML = list.map(item => `
-          <article class="card">
+        cardsGrid.innerHTML = list.map(item => {
+          const done = isDone(item.id);
+          const dateLabel = formatDateFr(getDoneDate(item.id));
+          return `
+          <article class="card ${done ? "is-done" : ""}">
             <div class="card-top">
               <span class="num-pill">Thème #${escapeHtml(item.numero)}</span>
               <div class="badges">
@@ -784,13 +959,27 @@
             <div class="card-tags">
               ${(item.tags || []).map(t => `<button type="button" class="tag" data-tag="${escapeHtml(t)}" title="Filtrer sur ${escapeHtml(t)}">#${escapeHtml(t)}</button>`).join("")}
             </div>
+            <div class="done-row no-print">
+              <label class="done-toggle" title="Cocher si ce thème a déjà été animé">
+                <input type="checkbox" class="done-checkbox" data-id="${escapeHtml(item.id)}" ${done ? "checked" : ""} />
+                <span>${done ? "Déjà fait" : "Marquer comme fait"}</span>
+              </label>
+              ${done && dateLabel ? `<span class="done-date">le ${escapeHtml(dateLabel)}</span>` : ""}
+            </div>
             <div class="card-footer">
               <span class="card-meta">⏱️ ${escapeHtml(item.dureeSeance)}</span>
               <button class="btn btn-primary open-btn" data-id="${escapeHtml(item.id)}">Ouvrir le conducteur →</button>
             </div>
           </article>
-        `).join("");
+        `;
+        }).join("");
 
+        cardsGrid.querySelectorAll(".done-checkbox").forEach(cb => {
+          cb.addEventListener("change", () => {
+            toggleDone(cb.dataset.id);
+            renderCards();
+          });
+        });
         cardsGrid.querySelectorAll(".open-btn").forEach(btn => {
           btn.addEventListener("click", () => openDetail(btn.dataset.id));
         });
@@ -963,9 +1152,28 @@
 
         libraryView.classList.add("hidden");
         detailView.classList.add("active");
+        updateDetailDoneBtn();
         renderDetailPanel();
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
+
+      btnDetailDone.addEventListener("click", () => {
+        if (!currentItem) return;
+        toggleDone(currentItem.id);
+        updateDetailDoneBtn();
+        renderCards();
+      });
+
+      btnClearDone.addEventListener("click", () => {
+        const count = data.filter(item => isDone(item.id)).length;
+        if (!count) return;
+        if (window.confirm(`Décocher les ${count} thème${count > 1 ? "s" : ""} marqué${count > 1 ? "s" : ""} « Déjà fait » ?`)) {
+          doneMap = {};
+          saveDoneMap(doneMap);
+          if (currentItem) updateDetailDoneBtn();
+          renderCards();
+        }
+      });
 
       // Modal Cadre
       cadreModalBody.innerHTML = `
@@ -994,6 +1202,7 @@
         detailView.classList.remove("active");
         libraryView.classList.remove("hidden");
         currentItem = null;
+        renderCards();
       });
 
       document.getElementById("btnPrint").addEventListener("click", () => window.print());
@@ -1009,9 +1218,11 @@
       document.getElementById("btnReset").addEventListener("click", () => {
         activeAxe = "Tous les axes";
         searchQuery = "";
+        statutFilter = "all";
         expositionFilter = "all";
         vigilanceFilter = "all";
         searchInput.value = "";
+        statutSelect.value = "all";
         expositionSelect.value = "all";
         vigilanceSelect.value = "all";
         renderAxes();
@@ -1042,6 +1253,11 @@
 
       searchInput.addEventListener("input", e => {
         searchQuery = e.target.value;
+        renderCards();
+      });
+
+      statutSelect.addEventListener("change", e => {
+        statutFilter = e.target.value;
         renderCards();
       });
 

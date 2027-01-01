@@ -1,6 +1,7 @@
 // Base de données de la Bibliothèque de Groupes de Parole — HDJ Santé Mentale
 // Zéro donnée patient. Thèmes transdiagnostiques + conducteurs d'animation (45 ou 60 min).
 // Temps 1 standardisé et détaillé (1A Accueil · 1B Cadre · 1C Météo intérieure · 1D Météo des pensées).
+// 30 thèmes (#01 à #30) répartis sur 5 axes cliniques.
 
 window.GROUPES_PAROLE_CADRE = {
   "titre": "Cadre sécurisant du Groupe de Parole (à rappeler en 2 min)",
@@ -2519,6 +2520,1509 @@ window.GROUPES_PAROLE_CATALOGUE = [
         "actions": [
           "Synthèse : on n'est jamais réduit à ses difficultés ; les ressources discrètes comptent autant que les grandes victoires.",
           "Tour de table de sortie : « Une petite ressource (interne ou extérieure) que vous emportez avec vous aujourd'hui ? »"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "20_ecrans_doomscrolling_hyperconnexion",
+    "numero": "20",
+    "titre": "Écrans, doomscrolling et hyperconnexion : refuge ou piège ?",
+    "sousTitre": "Explorer la fonction anesthésiante des écrans sans culpabiliser et retrouver des respirations hors-ligne",
+    "axe": "Corps, rythme & quotidien",
+    "exposition": "Doux (porte d'entrée)",
+    "expositionNiveau": "ok",
+    "vigilance": "Faible",
+    "vigilanceNiveau": "ok",
+    "publicIdeal": "Groupe ouvert ou fermé · Très parlant pour tous âges, fatigue mentale, insomnie ou retrait social",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Écrans",
+      "Attention",
+      "Sommeil",
+      "Fatigue",
+      "Habitudes"
+    ],
+    "resume": "Au-delà de la morale « les écrans c'est mal », un groupe lucide sur ce que le téléphone ou les réseaux remplacent vraiment (ennui, angoisse, solitude) et comment passer du scroll automatique à un usage choisi.",
+    "chaineCausale": "Vide, fatigue ou angoisse diffuse ➔ recours réflexe au flux continu (scroll / séries / infos) ➔ soulagement court suivi de saturation cognitive, comparaison sociale et dette de sommeil ➔ repérage d'une fonction de refuge légitime et test d'alternatives concrètes à faible effort.",
+    "pontHdj": {
+      "label": "🛡️ Pont ETP : Atelier Sommeil & Rythme circadien",
+      "url": "https://khalilou-59.github.io/etp-hdj/"
+    },
+    "phraseOuverture": "« On entend souvent qu'il faudrait “lâcher son téléphone”, comme si c'était simple. Aujourd'hui on regarde plutôt à quoi nos écrans nous servent vraiment — ce qu'ils apaisent, et ce qu'ils nous coûtent. »",
+    "briseGlace": "« Quelle est l'application ou le type de contenu que vous ouvrez par pur réflexe quand vous n'avez pas d'énergie ? »",
+    "checklist": [
+      "Disposer les chaises en cercle avec de l'eau (téléphones en mode silencieux retournés, sans ton policier).",
+      "Préparer le paperboard avec 2 colonnes : « Quand l'écran me dépanne » | « Quand l'écran me vide ».",
+      "Prévoir des post-its pour noter anonymement une astuce concrète de déconnexion douce."
+    ],
+    "varianteMediation": "Proposer une jauge dessinée au tableau de « l'écran refuge » (gauche) à « l'écran piège » (droite). Chacun place mentalement (ou avec un magnet) où il se situe en ce moment et raconte ce qui le fait glisser d'un côté ou de l'autre.",
+    "objectifsTherapeutiques": [
+      "Comprendre la fonction régulatrice de l'écran (anesthésie, distraction, lien minimal) sans jugement moral.",
+      "Distinguer le repos attentionnel réel de la stimulation passive qui fatigue le cerveau.",
+      "Identifier une friction simple (éloigner le chargeur, minuteur doux, remplacer 10 min) plutôt qu'un sevrage brutal."
+    ],
+    "postureAnimateur": [
+      "Éviter toute posture moralisatrice (« à mon époque… », « il faut désinstaller »).",
+      "Reconnaître que les écrans sont conçus pour capter l'attention (déculpabiliser la perte de temps).",
+      "Valider aussi les usages aidants : écouter un podcast pour dormir, garder le lien avec un proche, chercher une info rassurante."
+    ],
+    "vigilances": [
+      "⚠️ Sentiment de honte sur le temps d'écran (« je passe 7 h par jour sur mon lit ») ➔ normaliser que les journées sans élan amplifient la consommation passive.",
+      "⚠️ Comparaison sociale ou exposition à des contenus anxiogènes/dépressogènes (actualités en boucle, forums non modérés) ➔ rappeler que couper ou masquer un compte est un acte de soin.",
+      "⚠️ Si un participant évoque un usage compulsif envahissant (jeux d'argent en ligne, achats nocturnes, perte financière) ➔ accueillir avec neutralité et proposer un relais individuel adapté."
+    ],
+    "planB": "Si le groupe reste distant : faire un mini-sondage à main levée (« Qui a déjà ouvert une appli 2 minutes… et levé les yeux 1 heure plus tard ? ») pour détendre l'atmosphère et lancer la parole.",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Créer un climat non culpabilisant autour d'un comportement universel et aborder la fonction réelle de l'écran.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être présents. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on parle de nos écrans, du scroll et de l'hyperconnexion — pas pour se faire la morale, mais pour comprendre ce qu'ils font pour nous quand ça va moyen… et à quel moment ils commencent à nous épuiser. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Rappeler que l'on ne cherche pas à comparer ni à juger les temps d'écran : chacun fait avec ses ressources du jour."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Quelle est l'application ou le type de contenu que vous ouvrez par pur réflexe quand vous n'avez pas d'énergie ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : ce que l'écran remplace",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Identifier les besoins légitimes derrière le réflexe numérique (apaiser, combler le silence, se sentir relié).",
+        "axes": [
+          {
+            "titre": "Axe A — Refuge ou anesthésiant ?",
+            "tableau": "Ce que l'écran calme sur le coup : ennui · angoisse · silence · ruminations · fatigue",
+            "questions": [
+              "« À quel moment de la journée l'écran devient-il presque automatique chez vous ? »",
+              "« Qu'est-ce qui se passe juste avant d'attraper le téléphone — ennui, tension, solitude ou besoin de souffler ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : du subi au choisi",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Repérer les effets secondaires (comparaison, saturation, sommeil) et construire des micro-frictions réalistes.",
+        "axes": [
+          {
+            "titre": "Axe B — Ce qui se passe « après » 1 heure de scroll",
+            "tableau": "Avant (besoin de calme) ➔ Pendant (temps suspendu) ➔ Après (tête pleine, honte, agitation ou nuit retardée)",
+            "questions": [
+              "« Comment vous sentez-vous dans votre corps et votre tête en reposant le téléphone après une longue session ? »",
+              "« Quels contenus vous laissent plus léger(e)… et lesquels vous plombent sans que vous réussissiez à couper ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Mes « sas » de sortie sans violence",
+            "tableau": "Micro-frictions : chargeur hors du lit · mode nuit/niveaux de gris · 1 compte coupé · geste relais de 5 min",
+            "questions": [
+              "« Quelle toute petite règle ou astuce a déjà marché pour vous sans vous sentir frustré(e) ? »",
+              "« Par quoi pourrait-on remplacer juste 10 minutes d'écran les jours où l'on a zéro énergie ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Repartir avec une posture lucide, bienveillante et une micro-expérience faisable dès ce soir.",
+        "actions": [
+          "Résumer 3 repères issus du groupe : l'écran répond souvent à un besoin réel ; tout n'a pas le même coût attentionnel ; une petite friction vaut mieux qu'un interdit brutal.",
+          "Tour de table de sortie (droit au silence respecté) : « Quel petit test ou ajustement réaliste vous tente cette semaine ? »",
+          "Proposer de noter l'idée sur un papier ou dans son téléphone — puis ranger l'écran tranquillement."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "21_rapport_corps_logement",
+    "numero": "21",
+    "titre": "Habiter son corps et son logement quand on va mal",
+    "sousTitre": "Apaiser la honte liée au corps qui change, à l'hygiène en phase basse et au désordre du chez-soi",
+    "axe": "Corps, rythme & quotidien",
+    "exposition": "Modéré",
+    "expositionNiveau": "warn",
+    "vigilance": "Modéré",
+    "vigilanceNiveau": "warn",
+    "publicIdeal": "Groupe ouvert ou fermé · Patients en phase de stabilisation, prise de poids, fatigue durable ou isolement au domicile",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Corps",
+      "Logement",
+      "Honte",
+      "Quotidien",
+      "Dignité"
+    ],
+    "resume": "Un sujet rarement verbalisé mais massif : quand le moral chute, le corps (poids, traits, soin de soi) et l'appartement (vaisselle, linge, pièces fermées) deviennent des miroirs douloureux qui nourrissent la honte et l'isolement.",
+    "chaineCausale": "Souffrance psychique / effets de traitement ➔ négligence involontaire du corps ou du lieu de vie ➔ honte et évitement du regard d'autrui (ne plus inviter, ne plus sortir) ➔ déculpabilisation et gestes de « reconquête minimale » d'un coin sûr.",
+    "pontHdj": null,
+    "phraseOuverture": "« On parle souvent de ce qui se passe dans la tête, mais beaucoup moins de ce qui se passe dans le miroir et derrière la porte de chez soi quand on traverse une période difficile. »",
+    "briseGlace": "« Quel est le coin ou l'objet de votre chez-soi qui vous apporte aujourd'hui le plus de réconfort (même minuscule) ? »",
+    "checklist": [
+      "Salle chaleureuse et discrète (sujet intime, pas de passage extérieur visible).",
+      "Préparer 2 colonnes au tableau : « Ce qui me pèse dans le corps / chez moi » | « Mon mètre carré refuge ».",
+      "Prévoir des mouchoirs et de l'eau à portée."
+    ],
+    "varianteMediation": "Demander à chacun de dessiner ou décrire mentalement « une pièce refuge » : 3 éléments (lumière, texture, odeur ou rangement) qui rendraient l'espace un peu plus doux dès ce soir.",
+    "objectifsTherapeutiques": [
+      "Briser le tabou et la honte autour du désordre du logement et de la difficulté à prendre soin de son corps.",
+      "Comprendre que l'état du logement est souvent un thermomètre de l'état psychique, pas une faute morale.",
+      "Repérer une action de reconquête réaliste (« une zone de 50 cm », « un seul geste de soin corporel sans performance »)."
+    ],
+    "postureAnimateur": [
+      "Normaliser explicitement sans minimiser la souffrance : la difficulté à ranger ou se doucher est un symptôme fréquent, pas un manque de dignité.",
+      "Éviter toute injonction de type « ménage de printemps » ou régime/sport ; rester sur la notion de confort et de respect de soi.",
+      "Ne pas commenter les causes médicamenteuses de prise/perte de poids : renvoyer au médecin si besoin."
+    ],
+    "vigilances": [
+      "⚠️ Risque élevé de honte ou d'auto-dévalorisation sur l'apparence physique et les troubles alimentaires ➔ rappeler le non-jugement et éviter les chiffres de poids ou les régimes.",
+      "⚠️ Si un patient évoque une situation de grande précarité, d'insalubrité sévère ou d'incurie (syndrome de Diogène) ➔ accueillir avec dignité en groupe et proposer un accompagnement social/soignant individuel après la séance.",
+      "⚠️ Prudence face à la comparaison de confort de vie (chambre chez un parent, foyer, appartement seul) : parler du « chez-soi quel qu'il soit »."
+    ],
+    "planB": "Si la parole sur le corps bloque : centrer la discussion uniquement sur « le lieu de vie » (ce qui rend une pièce accueillante ou pesante), souvent beaucoup plus facile à aborder dans un premier temps.",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Autoriser la parole sur l'intime (corps et chez-soi) en posant une sécurité bienveillante et zéro jugement.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on aborde un sujet dont on parle rarement, alors qu'il pèse énormément au quotidien : notre rapport à notre corps et à notre logement quand on traverse des périodes difficiles. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Insister particulièrement sur la confidentialité et l'absence de jugement : chacun parle uniquement de ce qu'il choisit de partager."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Quel est le coin ou l'objet de votre chez-soi qui vous apporte aujourd'hui le plus de réconfort (même minuscule) ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : quand le décor reflète la fatigue",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Faire émerger le lien entre état psychique, rapport au corps et état du logement.",
+        "axes": [
+          {
+            "titre": "Axe A — Le cercle du désordre et de l'isolement",
+            "tableau": "Épuisement ➔ Pile qui s'accumule / soin de soi repoussé ➔ Honte ➔ On ferme sa porte",
+            "questions": [
+              "« Quand le moral baisse, qu'est-ce qui est le plus difficile à maintenir : le rythme de la maison, les soins de soi, ou les deux ? »",
+              "« Est-ce que l'état de votre logement a déjà empêché d'inviter quelqu'un ou d'ouvrir la porte ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : se réconcilier par petits bouts",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Aborder le corps sans violence et construire des gestes accessibles de soin et de rangement.",
+        "axes": [
+          {
+            "titre": "Axe B — Le corps qui change ou qu'on évite",
+            "tableau": "Corps « outil » · Corps « changé » · Soin minimal de respect vs exigence de perfection",
+            "questions": [
+              "« Qu'est-ce qui est le plus dur aujourd'hui dans votre rapport à votre corps ou à votre image ? »",
+              "« Quel geste simple vous aide à rester en lien avec votre corps sans exigence esthétique (eau chaude, vêtement confortable, crème, étirement) ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — La stratégie du « mètre carré refuge »",
+            "tableau": "1 surface dégagée (table de nuit, évier, canapé) · 5 minutes chrono · Droit à l'aide extérieure",
+            "questions": [
+              "« Quelle est votre technique quand une pièce vous semble insurmontable ? »",
+              "« Avez-vous déjà testé de ranger juste une toute petite zone… et quel effet ça a fait ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Clore en restaurant la dignité et la douceur envers soi et son environnement.",
+        "actions": [
+          "Rappeler les idées-clés : le désordre ou la négligence involontaire disent la fatigue, jamais la valeur d'une personne.",
+          "Tour de table de sortie (joker respecté) : « Quel tout petit geste de confort (pour votre corps ou un coin de chez vous) pourriez-vous vous offrir cette semaine ? »",
+          "Rester disponible 3–5 min après la séance si un participant a besoin d'évoquer une difficulté pratique ou un relais social."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "22_masquer_pour_tenir_masking",
+    "numero": "22",
+    "titre": "Masquer pour tenir : le coût du sourire de façade",
+    "sousTitre": "Mettre des mots sur l'épuisement de faire semblant d'aller bien devant les autres",
+    "axe": "Émotions, pensées & charge mentale",
+    "exposition": "Modéré",
+    "expositionNiveau": "warn",
+    "vigilance": "Modéré",
+    "vigilanceNiveau": "warn",
+    "publicIdeal": "Groupe ouvert ou fermé · Dépression fonctionnelle, anxiété sociale, burn-out, troubles de l'humeur, profils neuroatypiques",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Masking",
+      "Épuisement",
+      "Faux-self",
+      "Relations",
+      "Authenticité"
+    ],
+    "resume": "« Tout le monde me dit que j'ai l'air en forme, mais en rentrant je m'effondre. » Un thème libérateur sur la double fatigue de souffrir… et de cacher qu'on souffre pour ne pas inquiéter ou être rejeté.",
+    "chaineCausale": "Peur de décevoir, d'inquiéter ou d'être jugé ➔ sur-adaptation sociale permanente (masking / sourire de façade) ➔ effondrement en différé et sentiment profond d'être invisible ➔ repérage des contextes où l'on peut baisser la garde de 10 %.",
+    "pontHdj": {
+      "label": "🎬 Pont Docu-Débat #01 : La peur du rejet (PsykoCouac)",
+      "url": "https://khalilou-59.github.io/docu-debats-hdj/"
+    },
+    "phraseOuverture": "« On parle souvent de la fatigue de la maladie, mais rarement de la fatigue immense de jouer le rôle de quelqu'un qui va bien toute la journée. »",
+    "briseGlace": "« Sur une échelle de 0 à 10, à quel point portez-vous un “costume” ou un masque pour sortir de chez vous ? »",
+    "checklist": [
+      "Disposer les chaises en cercle avec de l'eau et des mouchoirs.",
+      "Préparer le paperboard avec 2 cercles concentriques : « Ce que je montre dehors » | « Ce qui se passe vraiment dedans ».",
+      "Prévoir des cartons pour écrire anonymement une phrase toute faite utilisée pour masquer (« ça va, juste fatigué »)."
+    ],
+    "varianteMediation": "Distribuer 1 carton vierge à chacun : écrire d'un côté le « masque » qu'on montre le plus souvent (ex : « sourire / humour / calme ») et de l'autre ce qu'il cache en général (ex : « panique / vide / besoin d'être seul »). Lecture volontaire.",
+    "objectifsTherapeutiques": [
+      "Nommer la surcharge cognitive et émotionnelle liée au masking (sur-adaptation sociale).",
+      "Comprendre que le masque a été une stratégie de protection utile, avant de devenir coûteuse.",
+      "Identifier 1 espace ou 1 personne avec qui baisser la garde sans tout exposer d'un coup."
+    ],
+    "postureAnimateur": [
+      "Valider la fonction protectrice du masque (il permet parfois de garder une place au travail ou d'éviter les questions intrusives).",
+      "Éviter l'injonction à « être 100 % authentique partout » : l'enjeu est le choix conscient, pas la mise à nu brutale.",
+      "Souligner le paradoxe : plus on masque bien, moins l'entourage imagine la détresse."
+    ],
+    "vigilances": [
+      "⚠️ Émotion forte chez les patients qui réalisent à quel point ils se sont oubliés pour rassurer les autres ➔ accueillir avec calme et rythme posé.",
+      "⚠️ Risque de confondre « enlever le masque » et se mettre en danger socialement (ex : tout dévoiler à un employeur hostile) ➔ relier à l'idée de dosage et de sécurité.",
+      "⚠️ Ne pas réduire le masking à un seul diagnostic (TSA, dépression, etc.) : le garder résolument transdiagnostique."
+    ],
+    "planB": "Si le mot « masque » semble abstrait : utiliser la formule très concrète « Quand je réponds “ça va, et toi ?” alors que ce n'est pas vrai du tout ».",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Légitimer l'épuisement invisible de la façade sociale et installer un espace où personne n'a besoin de sourire pour rassurer.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui, ici, vous n'avez rien à prouver et aucun sourire à maintenir. On parle de cette habitude de faire semblant d'aller bien pour tenir le coup — et de ce que ça nous coûte une fois la porte refermée. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Rappeler explicitement que même un visage fatigué, neutre ou silencieux est pleinement bienvenu dans ce cercle."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Sur une échelle de 0 à 10, à quel point portez-vous un “costume” ou un masque pour sortir de chez vous ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : les formes du masque",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Identifier les stratégies de façade utilisées au quotidien et ce qu'elles protègent.",
+        "axes": [
+          {
+            "titre": "Axe A — Mes masques préférés",
+            "tableau": "Humour · « Je gère » · Sur-gentillesse · Silence · Activité frénétique",
+            "questions": [
+              "« Comment cachez-vous le plus souvent que vous n'allez pas bien (humour, sourire, aide aux autres, isolement) ? »",
+              "« Qu'est-ce que ce masque vous évite de redouter sur le moment ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : le crash d'après et le dosage",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Relier la sur-adaptation au crash différé et expérimenter un allègement réaliste.",
+        "axes": [
+          {
+            "titre": "Axe B — L'addition du soir et du week-end",
+            "tableau": "Contrôle dehors ➔ Double fatigue ➔ Effondrement en privé + sentiment d'invisibilité",
+            "questions": [
+              "« Vous est-il déjà arrivé qu'on vous dise “mais tu as l'air tellement en forme !” alors que vous étiez à bout ? Qu'est-ce que ça fait ? »",
+              "« Combien de temps vous faut-il parfois pour récupérer après un repas de famille, une sortie ou une journée de travail ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Baisser la garde de 10 % en sécurité",
+            "tableau": "Entre « tout cacher » et « tout dire » : la zone intermédiaire (« je suis un peu à plat aujourd'hui »)",
+            "questions": [
+              "« Y a-t-il un lieu ou une personne devant qui vous pouvez enlever un bout de l'armure ? »",
+              "« Quelle phrase toute simple et honnête pourrait remplacer le “ça va super” automatique ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Sortir de la séance un peu plus léger et en lien avec ses vraies limites.",
+        "actions": [
+          "Synthétiser 3 points forts du groupe : le masque protège mais coûte cher ; il n'est pas obligatoire de tout dire pour être un peu plus vrai ; l'HDJ peut être un lieu d'entraînement.",
+          "Tour de table de sortie (droit au silence respecté) : « Si vous deviez laisser une phrase ou une petite permission à la sortie de cette salle, ce serait quoi ? »",
+          "Rester disponible quelques minutes si un participant a été touché par le thème."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23_procrastination_paralysie_decision",
+    "numero": "23",
+    "titre": "Procrastination anxieuse & paralysie face aux tâches",
+    "sousTitre": "Sortir du cercle de l'évitement (courriers, démarches, décisions simples) sans se traiter de flemmard",
+    "axe": "Émotions, pensées & charge mentale",
+    "exposition": "Doux (porte d'entrée)",
+    "expositionNiveau": "ok",
+    "vigilance": "Faible",
+    "vigilanceNiveau": "ok",
+    "publicIdeal": "Groupe ouvert ou fermé · Anxiété, dépression, surcharge administrative, TDAH / difficultés exécutives",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Procrastination",
+      "Administratif",
+      "Décisions",
+      "Anxiété",
+      "Micro-pas"
+    ],
+    "resume": "Les enveloppes qu'on n'ose plus ouvrir, le coup de fil repoussé depuis trois semaines, le choix d'un repas qui paralyse. Comprendre la procrastination comme une régulation émotionnelle d'urgence… et la débloquer.",
+    "chaineCausale": "Tâche associée à peur de mal faire, ennui ou angoisse (ex : MDPH, banque, appel) ➔ évitement qui soulage 10 minutes ➔ accumulation + honte qui décuplent l'angoisse ➔ fractionnement radical et appui extérieur pour franchir la première marche.",
+    "pontHdj": null,
+    "phraseOuverture": "« On croit souvent que remettre à demain est un problème de volonté. En réalité, c'est presque toujours une façon d'éviter une émotion désagréable — la peur de mal faire, la confusion ou l'angoisse. »",
+    "briseGlace": "« Quelle est la petite tâche “bête” (mail, coup de fil, papier) qui vous regarde depuis le plus longtemps dans un coin ? »",
+    "checklist": [
+      "Tableau avec un schéma en 3 étapes : « Tâche ➔ Émotion désagréable ➔ Report / Soulagement court ➔ Boule de neige ».",
+      "Prévoir des post-its pour que chacun puisse choisir une « tâche caillou dans la chaussure » (sans obligation de la lire).",
+      "Eau et chaises en cercle."
+    ],
+    "varianteMediation": "Atelier « 2 minutes pour démarrer » : chacun note sur un papier une tâche bloquée et la découpe en 3 micro-actions absurdes de moins de 2 minutes (ex : juste poser l'enveloppe sur la table, sans l'ouvrir).",
+    "objectifsTherapeutiques": [
+      "Dissocier procrastination anxieuse et paresse.",
+      "Repérer l'émotion précise cachée derrière l'évitement (peur de la mauvaise nouvelle, perfectionnisme, surcharge exécutive).",
+      "Expérimenter des leviers concrets de démarrage : accompagnement en « double présence » (body doubling), micro-étape de 2 min, permission de faire imparfaitement."
+    ],
+    "postureAnimateur": [
+      "Dédramatiser avec légèreté et humour bienveillant : la phobie administrative est extrêmement répandue.",
+      "Ne pas proposer de solutions techniques complexes (tableaux Excel, applis lourdes) : rester sur l'activation douce.",
+      "Valoriser le recours à l'aide humaine (assistante sociale, proche, être dans la même pièce)."
+    ],
+    "vigilances": [
+      "⚠️ Sentiment de panique ou de honte aiguë si des dettes, impayés ou ruptures de droits (CAF, loyer, MDPH) sont évoqués ➔ accueillir sans juger et orienter rapidement vers l'assistante sociale du service en fin de groupe.",
+      "⚠️ Éviter la compétition de productivité entre participants (« moi j'ai tout réglé ce week-end »).",
+      "⚠️ Rappeler que les fonctions exécutives (planifier, prioriser, initier) sont directement impactées par la dépression, l'anxiété ou les troubles attentionnels."
+    ],
+    "planB": "Si personne n'ose citer sa propre tâche bloquée : proposer un exemple universel au tableau (« ouvrir un courrier administratif gris ») et décortiquer ensemble ce qui fait peur avant même d'ouvrir l'enveloppe.",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Déculpabiliser d'emblée la paralysie face aux tâches et aux décisions du quotidien.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on parle d'un phénomène ultra concret : ces tâches, ces courriers ou ces choix simples qu'on repousse pendant des jours alors qu'ils nous pèsent en permanence dans la tête. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Rappeler qu'on ne juge ni les piles de courriers ni les retards — on cherche juste à comprendre le blocage."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Quelle est la petite tâche “bête” (mail, coup de fil, papier) qui vous regarde depuis le plus longtemps dans un coin ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : ce qui bloque vraiment",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Mettre des mots sur les émotions et mécanismes cognitifs qui figent le passage à l'acte.",
+        "axes": [
+          {
+            "titre": "Axe A — L'émotion cachée derrière le report",
+            "tableau": "Ce n'est pas de la paresse : peur de la mauvaise nouvelle · peur de mal faire · trop d'étapes d'un coup · brouillard mental",
+            "questions": [
+              "« Quand vous reportez une tâche, est-ce que vous vous reposez vraiment… ou est-ce qu'elle continue à vous ronger en arrière-plan ? »",
+              "« Quel type de tâche vous paralyse le plus : l'administratif, les décisions pour vous, ou répondre aux gens ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : débloquer la première marche",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Partager des techniques pragmatiques pour court-circuiter le blocage initial.",
+        "axes": [
+          {
+            "titre": "Axe B — L'effet boule de neige et la honte",
+            "tableau": "Plus on attend ➔ plus la tâche paraît énorme ➔ plus on a honte de demander de l'aide",
+            "questions": [
+              "« Est-ce que vous avez déjà été surpris(e), en faisant enfin une tâche repoussée depuis un mois, de voir qu'elle prenait en fait 5 minutes ? »",
+              "« Qu'est-ce qui rend si difficile le fait de dire à quelqu'un “aide-moi juste à ouvrir cette enveloppe” ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Ma boîte à déclencheurs anti-blocage",
+            "tableau": "Faire à deux (body doubling) · Version imparfaite · Découper en « geste ridicule » de 2 min · 1 seule chose par jour",
+            "questions": [
+              "« Qu'est-ce qui a déjà réussi à vous remettre en mouvement sans vous violenter ? »",
+              "« Quel est l'avantage de faire une tâche juste “à 60 %” plutôt que d'attendre de pouvoir la faire parfaitement ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Repartir avec une seule micro-action réaliste et dédramatisée.",
+        "actions": [
+          "Synthétiser 3 clés : la procrastination est souvent une protection contre l'angoisse ; le soulagement du report est un piège ; la première micro-marche compte plus que la perfection.",
+          "Tour de table de sortie (joker respecté) : « Quelle toute petite première étape (moins de 5 minutes) pourriez-vous tester cette semaine ? »",
+          "Orienter discrètement vers le service social si un participant exprime un blocage administratif critique."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "24_evitement_anxiete_anticipation",
+    "numero": "24",
+    "titre": "Anxiété anticipatoire & piège de l'évitement",
+    "sousTitre": "Comprendre comment éviter ce qui fait peur soulage tout de suite… mais rétrécit peu à peu le terrain de jeu",
+    "axe": "Émotions, pensées & charge mentale",
+    "exposition": "Modéré",
+    "expositionNiveau": "warn",
+    "vigilance": "Modéré",
+    "vigilanceNiveau": "warn",
+    "publicIdeal": "Groupe ouvert ou fermé · Troubles anxieux, agoraphobie, anxiété sociale, crises d'angoisse ou évitement du quotidien",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Anxiété",
+      "Évitement",
+      "Anticipation",
+      "Crise d'angoisse",
+      "Courage"
+    ],
+    "resume": "Annuler au dernier moment, ne plus prendre les transports, faire un grand détour, chercher à être rassuré en boucle. Décortiquer le mécanisme du soulagement immédiat qui entretient la peur sur le long terme.",
+    "chaineCausale": "Anticipation d'un danger ou d'un malaise ➔ évitement ou sécurité excessive ➔ chute brutale de l'anxiété (récompense immédiate) ➔ le cerveau apprend que « j'ai eu raison d'avoir peur » et le périmètre de vie rétrécit ➔ ré-apprivoisement très progressif par choix.",
+    "pontHdj": null,
+    "phraseOuverture": "« Éviter ce qui nous angoisse, c'est tout à fait logique : ça soulage en quelques secondes. Le seul problème, c'est que notre cerveau y prend goût et finit par nous faire peur pour des choses de plus en plus petites. »",
+    "briseGlace": "« Avez-vous déjà fait un énorme effort d'imagination pour trouver une excuse… alors que le vrai motif était la peur ou l'angoisse ? »",
+    "checklist": [
+      "Dessiner au tableau le « cercle du rétrécissement » (3 cercles : Zone verte / Zone orange / Zone rouge).",
+      "Eau, mouchoirs, porte dégagée (rassure les participants sujets aux crises d'angoisse).",
+      "Prévoir des cartes ou post-its pour situer un petit défi réaliste."
+    ],
+    "varianteMediation": "Représenter ensemble une « échelle des petits pas » (de 0 à 10) sur un thème banal choisi par le groupe (ex : prendre un café en terrasse, prendre le bus 1 arrêt) pour visualiser concrètement l'exposition douce.",
+    "objectifsTherapeutiques": [
+      "Comprendre le mécanisme de renforcement de l'évitement (soulagement immédiat vs maintien de la peur).",
+      "Repérer les évitements subtils (s'asseoir près de la porte, regarder le sol, demander sans cesse d'être rassuré).",
+      "Imaginer une reprise d'espace choisie et ultra progressive, sans héroïsme ni forcing."
+    ],
+    "postureAnimateur": [
+      "Ne jamais ridiculiser ni minimiser une peur irrationnelle (« il n'y a pas de danger » ne marche pas).",
+      "Valoriser le moindre pas en zone orange — même rester 2 minutes et repartir volontairement.",
+      "Éviter toute exposition forcée ou scénario angoissant brutal en séance."
+    ],
+    "vigilances": [
+      "⚠️ Déclenchement d'une bouffée d'angoisse en parlant de crises passées ➔ garder des repères d'ancrage prêts (respiration, pieds au sol, sortie calme possible).",
+      "⚠️ Distinction importante : l'évitement d'un vrai danger ou d'un lieu toxique est sain — ce groupe porte sur la peur qui empêche de vivre ce qu'on a *envie* de faire.",
+      "⚠️ En cas d'évitement lié à un traumatisme (TSPT), ne jamais creuser la scène traumatique en groupe : recentrer sur le présent et orienter vers le soin spécialisé."
+    ],
+    "planB": "Si le groupe craint d'exposer ses peurs : travailler sur le personnage fictif de « l'alarme incendie trop sensible » (une alarme qui sonne pour une tartine grillée autant que pour un vrai feu) et lister comment on la calme.",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Poser un cadre rassurant (sortie libre, zéro forcing) et normaliser le fonctionnement d'une alarme anxieuse hypersensible.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être présents. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on regarde un mécanisme que notre cerveau utilise pour nous protéger : l'évitement et l'anticipation anxieuse. On va voir pourquoi ça marche tellement bien sur le coup… et pourquoi ça nous enferme parfois à long terme. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Rappeler la règle de la porte ouverte : si l'anxiété monte pendant le groupe, on peut boire de l'eau, respirer ou sortir 2 minutes."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Avez-vous déjà fait un énorme effort d'imagination pour trouver une excuse… alors que le vrai motif était la peur ou l'angoisse ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : quand la peur décide à ma place",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Identifier les formes visibles et invisibles de l'évitement au quotidien.",
+        "axes": [
+          {
+            "titre": "Axe A — Les évitements francs et les « rituels de sécurité »",
+            "tableau": "Annuler · Faire un détour · Sortir seulement accompagné · Surveiller son cœur · Chercher à être rassuré",
+            "questions": [
+              "« Quand l'angoisse monte avant un rendez-vous ou une sortie, quel scénario votre tête vous raconte-t-elle en boucle ? »",
+              "« Quelles sont les petites ruses que vous mettez en place pour vous sentir en sécurité sans que les autres le voient ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : regagner du terrain millimètre par millimètre",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Repérer le piège du soulagement court et construire des micro-expériences réalistes en zone orange.",
+        "axes": [
+          {
+            "titre": "Axe B — Le piège du soulagement immédiat",
+            "tableau": "J'évite ➔ Ouf ! (0 angoisse) ➔ Le cerveau conclut : « C'était vraiment dangereux » ➔ Périmètre rétréci",
+            "questions": [
+              "« Quand vous annulez au dernier moment, ça soulage combien de temps avant que la déception ou la culpabilité n'arrive ? »",
+              "« Qu'est-ce que la peur vous a fait perdre ces derniers mois que vous aimeriez retrouver un peu ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Ma prochaine micro-expérience en « zone orange »",
+            "tableau": "Zone verte (facile) · Zone orange (inconfort gérable, 3–4/10) · Zone rouge (pas maintenant)",
+            "questions": [
+              "« Quel est un petit pas inconfortable mais *faisable* que vous avez déjà réussi récemment — même avec la peur dans le sac à dos ? »",
+              "« Comment se féliciter quand on ose un petit pas, même si ce n'était pas agréable du début à la fin ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Terminer par une mise au calme corporelle et une perspective encourageante.",
+        "actions": [
+          "Rappeler les 3 idées-clés : la peur est une fausse alerte, pas une preuve de danger ; le courage ce n'est pas ne plus avoir peur, c'est avancer de 5 cm malgré elle ; on ne force jamais la zone rouge.",
+          "Exercice d'atterrissage de 60 secondes : 3 expirations longues + contact des pieds au sol.",
+          "Tour de table de sortie (joker respecté) : « Un mot sur ce avec quoi vous repartez aujourd'hui ? »"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25_deuils_invisibles_vie_davant",
+    "numero": "25",
+    "titre": "Deuils invisibles : faire le deuil de la « vie d'avant »",
+    "sousTitre": "Accueillir la tristesse et la colère face aux projets perdus, au rythme d'avant et aux renoncements",
+    "axe": "Relations, limites & regard des autres",
+    "exposition": "Engageant",
+    "expositionNiveau": "alert",
+    "vigilance": "Élevé",
+    "vigilanceNiveau": "alert",
+    "publicIdeal": "Groupe fermé ou ouvert stabilisé · Co-animation fortement recommandée · Pathologies chroniques, post-burn-out, rupture de parcours",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Deuil",
+      "Renoncement",
+      "Identité",
+      "Tristesse",
+      "Acceptation"
+    ],
+    "resume": "On reconnaît le deuil quand quelqu'un meurt, presque jamais quand on perd une carrière, une énergie, une insouciance, un rêve ou une relation à cause de la maladie. Un groupe profond pour légitimer ces pertes silencieuses.",
+    "chaineCausale": "Rupture de trajectoire psychique ou corporelle ➔ perte silencieuse non reconnue socialement (ni funérailles, ni droit à la tristesse) ➔ lutte épuisante pour redevenir « exactement comme avant » ou colère gelée ➔ reconnaissance du deuil qui ouvre la place à une autre vie possible.",
+    "pontHdj": null,
+    "phraseOuverture": "« On n'a pas toujours perdu une personne pour vivre un deuil. Parfois on pleure un métier, un niveau d'énergie, une liberté ou la personne insouciante qu'on était avant. »",
+    "briseGlace": "« Quand on dit “j'aimerais redevenir comme avant”, qu'est-ce qui vous manque le plus dans cet “avant” ? (Un seul mot ou joker.) »",
+    "checklist": [
+      "Co-animation fortement recommandée (thème à charge émotionnelle élevée).",
+      "Salle calme, mouchoirs en abondance, eau, temps suffisant pour un vrai sas de clôture (10–12 min).",
+      "Tableau sobre avec 2 mots : « Ce qui a changé / est parti » | « Ce qui reste debout ou peut naître »."
+    ],
+    "varianteMediation": "Proposer 2 feuilles : une pour noter symboliquement « ce que je laisse avec respect derrière moi » (pliée et gardée ou déchirée selon le souhait) et une pour « ce que j'emporte avec moi pour la suite ».",
+    "objectifsTherapeutiques": [
+      "Légitimer les deuils non reconnus (carrière, santé, jeunesse, insouciance, idéal de soi).",
+      "Mettre des mots sur l'ambivalence : colère, tristesse, soulagement parfois, et fatigue de la comparaison avec l'avant.",
+      "Introduire l'idée que « faire avec ce qui est là » n'est pas abandonner ni trahir qui on a été."
+    ],
+    "postureAnimateur": [
+      "Éviter absolument les phrases toutes faites de positif toxique (« tout arrive pour une raison », « c'est un mal pour un bien », « tu vas rebondir encore plus fort »).",
+      "Tolérer le silence et les larmes sans précipiter la consolation.",
+      "Veiller à la transition vers le présent et le concret dans le Temps 4 pour ne laisser personne à vif."
+    ],
+    "vigilances": [
+      "⚠️ Thème très sensible : risque d'émergence de détresse aiguë, d'idées de désespoir ou de deuil récent d'un proche ➔ surveiller le non-verbal, proposer un retrait accompagné si besoin et un point individuel systématique si un patient sort bouleversé.",
+      "⚠️ Attention aux patients en phase aiguë ou très décompensée : privilégier un thème Doux/Modéré ce jour-là.",
+      "⚠️ Prévoir obligatoirement la co-animation et 10 minutes réelles de sas d'atterrissage en fin de séance."
+    ],
+    "planB": "Si la tristesse devient trop lourde ou que le silence se fige : proposer de nommer non pas « ce qui est perdu », mais « une valeur ou une qualité de l'avant qui est toujours là aujourd'hui, même en plus petit ».",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Installer un contenant solide, chaleureux et profondément sécurisant avant d'ouvrir la question des pertes.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on aborde un thème profond mais souvent libérateur : ces deuils invisibles qu'on ne nomme presque jamais — le deuil d'un rythme, d'un métier, d'une énergie ou d'une image de soi. Ici, il n'y a aucune obligation de “penser positif”. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Rappeler particulièrement le droit de sortir souffler accompagné du co-animateur et l'interdiction des phrases de conseil ou de minimisation."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Quand on dit “j'aimerais redevenir comme avant”, qu'est-ce qui vous manque le plus dans cet “avant” ? (Un seul mot ou joker.) »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : nommer l'invisible",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Donner droit de cité à des pertes réelles que l'entourage minimise souvent.",
+        "axes": [
+          {
+            "titre": "Axe A — Les deuils qui n'ont pas de nom",
+            "tableau": "Deuil d'un projet · d'un métier · d'un corps · d'une relation · d'une insouciance · d'un rythme",
+            "questions": [
+              "« Quel changement ou renoncement a été le plus difficile à digérer parce que les autres disaient “c'est pas si grave” ? »",
+              "« Quelles émotions cohabitent chez vous quand vous repensez à votre “vie d'avant” (tristesse, colère, nostalgie, parfois soulagement) ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : entre nostalgie et reconstruction",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Identifier le piège de la guerre contre le passé et repérer ce qui reste vivant.",
+        "axes": [
+          {
+            "titre": "Axe B — Le coût de vouloir tout réparer à l'identique",
+            "tableau": "Comparer « moi aujourd'hui » à « moi à 100 % d'avant » ➔ épuisement et colère permanente",
+            "questions": [
+              "« Est-ce que se comparer à son “ancien moi” vous donne de l'élan… ou vous met des bâtons dans les roues ? »",
+              "« Comment répondre intérieurement à la phrase “je ne serai plus jamais comme avant” ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Ce qui survit et ce qui se transforme",
+            "tableau": "Ne pas effacer l'histoire · Garder les racines · Inventer une autre forme (plus ajustée, plus vraie)",
+            "questions": [
+              "« Avec le recul, y a-t-il quelque chose dans votre manière de vivre aujourd'hui que vous trouvez plus juste ou plus précieux qu'avant ? »",
+              "« Qu'est-ce qui mérite d'être emporté de l'avant vers la suite de votre chemin ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & sas d'atterrissage renforcé",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Refermer l'enveloppe émotionnelle et ramener tout le groupe dans le concret du présent.",
+        "actions": [
+          "Valider la profondeur et le courage du groupe : nommer ce qui est perdu permet d'arrêter de se battre seul contre le réel.",
+          "Ancrage corporel court (pieds au sol, respiration calme, regard sur la pièce) pour sortir de la résonance émotionnelle.",
+          "Tour de table de sortie très concret (joker respecté) : « Qu'est-ce que vous allez faire de simple et doux juste en sortant d'ici aujourd'hui ? »",
+          "Temps d'accueil individuel obligatoire de 5 min si un participant est resté très ému."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "26_demander_aide_sans_fardeau",
+    "numero": "26",
+    "titre": "Demander de l'aide sans se sentir un fardeau",
+    "sousTitre": "Déconstruire l'hyper-indépendance défensive, la peur d'être redevable et l'angoisse de déranger",
+    "axe": "Relations, limites & regard des autres",
+    "exposition": "Modéré",
+    "expositionNiveau": "warn",
+    "vigilance": "Modéré",
+    "vigilanceNiveau": "warn",
+    "publicIdeal": "Groupe ouvert ou fermé · Profils « forts / aidants », isolement relationnel, sentiment de culpabilité envers les proches ou l'équipe",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Aide",
+      "Autonomie",
+      "Culpabilité",
+      "Fardeau",
+      "Réciprocité"
+    ],
+    "resume": "« Je préfère crever seul que de demander un coup de main. » Explorer pourquoi demander de l'aide semble humiliant ou risqué, alors qu'accepter d'aider les autres nous semble naturel.",
+    "chaineCausale": "Croyance « avoir besoin = être faible / un poids » ➔ refus d'aide et hyper-indépendance jusqu'à la rupture ➔ isolement et épuisement ➔ différencier demande claire et fardeau, et tester une petite demande concrète et bornée.",
+    "pontHdj": null,
+    "phraseOuverture": "« Beaucoup d'entre nous sont champions pour aider les autres… et complètement bloqués dès qu'il s'agit de dire “là, je n'y arrive pas seul(e)”. »",
+    "briseGlace": "« Sur 10, à quel point est-il facile pour vous d'offrir de l'aide… et sur 10, à quel point est-il facile d'en demander ? »",
+    "checklist": [
+      "Tableau avec 2 colonnes : « Ce qui me freine à demander » | « Ce que je ressens quand un ami me demande un coup de main ».",
+      "Eau et chaises en cercle.",
+      "Post-its pour formuler une « demande miniature » et claire."
+    ],
+    "varianteMediation": "Jeu de formulation bienveillant en groupe : transformer une phrase floue/coupable (« Désolé de t'embêter, laisse tomber… ») en une demande claire, courte et libre (« Est-ce que tu aurais 15 minutes mardi pour m'accompagner ? Si non, aucun souci »).",
+    "objectifsTherapeutiques": [
+      "Mettre en lumière le double standard (aider l'autre = lien ; demander = fardeau).",
+      "Comprendre l'origine protectrice de l'hyper-indépendance (peur du refus, peur de devoir quelque chose, fierté).",
+      "Apprendre à formuler une demande précise et qui laisse à l'autre la liberté de dire non."
+    ],
+    "postureAnimateur": [
+      "Ne pas culpabiliser ceux qui refusent de l'aide : c'est souvent lié à une histoire où dépendre a été dangereux ou humiliant.",
+      "Insister sur la réciprocité à long terme (la balance ne s'équilibre pas dans la même semaine).",
+      "Souligner que demander de l'aide peut aussi être un acte d'autonomie et de maturité."
+    ],
+    "vigilances": [
+      "⚠️ Sentiment d'être « un fardeau pour sa famille / la société » : si un patient glisse vers un discours de désespoir ou d'idéation suicidaire (« ils seraient mieux sans moi ») ➔ accueil calme immédiat, cadrage de sécurité et entretien individuel impératif en fin de séance.",
+      "⚠️ Respecter les expériences réelles où une demande d'aide a été mal accueillie ou rejetée.",
+      "⚠️ Différencier aide professionnelle (soignants, AS) et aide affective (proches)."
+    ],
+    "planB": "Si le groupe dit « je n'ai personne à qui demander » : travailler d'abord sur les demandes simples du quotidien (commerçant, médecin, infirmière, HDJ) et sur ce que ça fait d'être *reçu* quand on demande.",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Mettre en évidence avec douceur le contraste universel entre donner de l'aide et en recevoir.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on parle d'un sujet qui touche presque tout le monde ici : la difficulté à demander de l'aide sans avoir l'impression d'être un poids, de déranger ou d'échouer. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Rappeler la parole en « je » et le droit au silence à tout moment."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Sur 10, à quel point est-il facile pour vous d'offrir de l'aide… et sur 10, à quel point est-il facile d'en demander ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : pourquoi est-ce si dur de demander ?",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Identifier les peurs et croyances cachées derrière l'hyper-indépendance.",
+        "axes": [
+          {
+            "titre": "Axe A — Les freins invisibles",
+            "tableau": "Peur de déranger · Peur du refus · Peur d'être redevable · Impression d'être faible · Déceptions passées",
+            "questions": [
+              "« Quand vous avez besoin d'aide, quelle petite voix se met à parler dans votre tête pour vous en empêcher ? »",
+              "« Qu'est-ce qui fait le plus peur : que l'autre dise non… ou qu'il dise oui et que vous ayez l'impression de lui devoir quelque chose ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : renverser le double standard",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Éprouver la logique de réciprocité et tester des demandes claires et légères.",
+        "axes": [
+          {
+            "titre": "Axe B — Et quand c'est un proche qui VOUS demande ?",
+            "tableau": "Moi qui demande = fardeau (?) | Un ami qui me demande = confiance et lien (!)",
+            "questions": [
+              "« Est-ce que vous trouvez qu'un ami est un “fardeau” quand il vous demande un coup de main ou une écoute ? »",
+              "« Pourquoi s'applique-t-on souvent une règle beaucoup plus dure qu'aux autres ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — L'art de la demande claire et libre",
+            "tableau": "Formule : Besoin précis + Borné dans le temps + « Si tu ne peux pas, aucun souci »",
+            "questions": [
+              "« Quelle est la différence entre demander un coup de main précis… et tout déverser sans limite ? »",
+              "« Quelle toute petite demande “de sécurité” pourriez-vous oser cette semaine (à un pro, un ami ou un proche) ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Repartir avec l'idée que demander de l'aide renforce aussi l'autonomie.",
+        "actions": [
+          "Résumer 3 repères : être autonome ne veut pas dire être seul ; demander précisément rend l'autre plus à l'aise pour répondre oui ou non ; accepter de recevoir laisse une place à l'autre.",
+          "Tour de table de sortie (joker respecté) : « Une idée ou une phrase que vous gardez de ce groupe ? »",
+          "Point individuel en fin de séance si un sentiment persistant d'être un fardeau a été exprimé."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "27_vie_affective_intimite_liens",
+    "numero": "27",
+    "titre": "Vie affective, couple & intimité malgré la vulnérabilité",
+    "sousTitre": "Aborder avec pudeur la peur d'aimer, le célibat subi, la vie à deux et l'impact des soins sur le lien affectif",
+    "axe": "Relations, limites & regard des autres",
+    "exposition": "Engageant",
+    "expositionNiveau": "alert",
+    "vigilance": "Modéré",
+    "vigilanceNiveau": "warn",
+    "publicIdeal": "Groupe fermé ou ouvert bien installé · Adultes, co-animation appréciée · Pudeur et cadre ferme requis",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Couple",
+      "Intimité",
+      "Célibat",
+      "Affection",
+      "Vulnérabilité"
+    ],
+    "resume": "Un sujet que les patients osent rarement poser en consultation : comment rencontrer quelqu'un quand on va mal ? Comment garder un équilibre de couple sans devenir « patient » et « aidant » ? Comment vivre la tendresse et le désir quand tout est bousculé ?",
+    "chaineCausale": "Vulnérabilité psychique / effets des soins ➔ peur de ne pas être « aimable » ou bascule du couple en relation soignant/soigné ➔ retrait affectif ou tension silencieuse ➔ réaffirmer le droit au lien, à la tendresse et au dialogue ouvert.",
+    "pontHdj": null,
+    "phraseOuverture": "« On parle beaucoup de travail, de sommeil ou de famille en soin, mais presque jamais d'amour, de tendresse et de vie affective — alors que c'est une part essentielle de la vie humaine. »",
+    "briseGlace": "« Dans une relation affective (passée, actuelle ou rêvée), quel est le petit geste ou l'attention qui vous fait sentir vraiment en sécurité ? »",
+    "checklist": [
+      "Salle intime, chaises en cercle, eau et mouchoirs.",
+      "Cadre de pudeur renforcé : on parle d'émotions, d'équilibre et de besoins, sans détails crus ni intrusion.",
+      "Tableau sobre : « Ce que la fragilité complique » | « Ce qui protège le lien »."
+    ],
+    "varianteMediation": "Photolangage ou cartes-valeurs autour du lien : choisir un mot qui compte le plus aujourd'hui dans la sphère affective (confiance, calme, humour, espace, tendresse, écoute, égalité).",
+    "objectifsTherapeutiques": [
+      "Légitimer la vie affective et le besoin d'amour/de tendresse comme faisant partie intégrante du rétablissement.",
+      "Explorer le glissement possible entre partenaire et aidant (en couple) et la peur du « quand/comment le dire ? » (en rencontre).",
+      "Évoquer avec pudeur et respect l'impact possible des symptômes ou traitements sur la libido/le désir (sans jamais donner de conseil médical)."
+    ],
+    "postureAnimateur": [
+      "Poser un cadre de pudeur clair dès le départ : parler en « je », pas d'injonction à se livrer sur sa sexualité.",
+      "Inclure explicitement toutes les situations : en couple, célibataire, en séparation, ou sans désir actuel.",
+      "Renvoyer toute question sur la baisse de libido ou les effets secondaires vers le médecin/psychiatre prescripteur (jamais de conseil de traitement en groupe)."
+    ],
+    "vigilances": [
+      "⚠️ Risque d'évocation de violences conjugales, d'emprise ou d'agressions sexuelles passées ➔ stopper délicatement le récit trop cru pour protéger le groupe, valider la souffrance et proposer un entretien individuel immédiat/après la séance.",
+      "⚠️ Attention au sentiment de grande solitude ou de désespoir chez les personnes célibataires depuis longtemps.",
+      "⚠️ Veiller à maintenir une atmosphère d'inclusion (orientations affectives et choix de vie respectés)."
+    ],
+    "planB": "Si la pudeur fige la salle : recentrer sur le thème universel « Qu'est-ce qui fait qu'on se sent en sécurité pour montrer une part fragile de soi à quelqu'un qu'on aime ? ».",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Ouvrir un espace pudique, inclusif et sécurisé sur un sujet humain majeur souvent tabou en psychiatrie.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on parle d'un sujet qu'on aborde rarement en soin, avec beaucoup de pudeur et de liberté : la vie affective, le couple, le célibat et la tendresse quand on traverse une fragilité psychique. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Préciser le cadre de pudeur : aucun détail intime ou sexuel obligatoire ; toutes les situations (couple, célibat, pause) ont leur place."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Dans une relation affective (passée, actuelle ou rêvée), quel est le petit geste ou l'attention qui vous fait sentir vraiment en sécurité ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : aimer quand on se sent fragile",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Accueillir les doutes légitimes autour de l'estime affective, de la rencontre ou de la vie à deux.",
+        "axes": [
+          {
+            "titre": "Axe A — Peur de ne pas être « suffisant(e) »",
+            "tableau": "Rencontrer : « Quand le dire ? » | En couple : « Ne pas devenir un poids » | Célibat : « Suis-je aimable ainsi ? »",
+            "questions": [
+              "« Quand on traverse une période de fragilité, qu'est-ce qui devient le plus compliqué dans la vie affective ? »",
+              "« Avez-vous déjà eu l'impression qu'il fallait être “guéri(e) et parfait(e)” pour avoir le droit d'aimer ou d'être aimé(e) ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : préserver l'équilibre et la tendresse",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Distinguer relation affective et relation de soin, et explorer d'autres formes d'intimité.",
+        "axes": [
+          {
+            "titre": "Axe B — Couple vs équipe médicale",
+            "tableau": "Risque : partenaire qui surveille/soigne ➔ perte de légèreté et de désir",
+            "questions": [
+              "« Comment garder des moments à deux (ou pour soi) qui ne tournent pas autour de la maladie ou des rendez-vous ? »",
+              "« Comment parler avec pudeur de la fatigue ou d'une baisse de désir sans que l'autre pense que c'est un manque d'amour ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Réinventer le lien et la sécurité",
+            "tableau": "Tendresse · Humour · Rythme respecté · Droit au temps pour soi · Amitié affective",
+            "questions": [
+              "« Quand l'énergie manque, quelles autres formes de proximité ou de tendresse nourrissent malgré tout le lien ? »",
+              "« Quel est votre besoin numéro 1 pour vous sentir respecté(e) dans une relation affective ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Clore avec douceur, dignité et respect des rythmes de chacun.",
+        "actions": [
+          "Rappeler les 3 idées-clés : la vulnérabilité n'enlève rien au droit au lien ; un sujet de désir ou d'effets secondaires peut toujours se discuter avec le médecin ; prendre soin de sa relation à soi fait déjà partie du chemin.",
+          "Tour de table de sortie (joker respecté) : « Un mot ou une qualité que vous avez envie de cultiver dans vos liens ? »",
+          "Rester disponible en individuel pour tout questionnement personnel ou orientation médicale."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "28_identite_hors_diagnostic",
+    "numero": "28",
+    "titre": "Qui suis-je en dehors du diagnostic et des symptômes ?",
+    "sousTitre": "Défusionner la personne de son étiquette médicale et réinvestir une identité multiple",
+    "axe": "Travail, identité & rétablissement",
+    "exposition": "Engageant",
+    "expositionNiveau": "alert",
+    "vigilance": "Modéré",
+    "vigilanceNiveau": "warn",
+    "publicIdeal": "Groupe ouvert ou fermé · Parcours chroniques, post-hospitalisation, annonce diagnostique récente ou sentiment de perte d'identité",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Identité",
+      "Diagnostic",
+      "Auto-stigmatisation",
+      "Rétablissement",
+      "Valeurs"
+    ],
+    "resume": "« Quand je me présente dans ma tête, le trouble prend toute la place. » Un groupe puissant pour passer de « je suis [diagnostic] » à « je suis une personne qui vit avec… », et retrouver ses goûts, ses valeurs et son humour.",
+    "chaineCausale": "Diagnostic ou long parcours de soins ➔ auto-stigmatisation et fusion identitaire (toute émotion est interprétée comme un symptôme) ➔ rétrécissement de l'image de soi ➔ réactivation des multiples facettes de la personne (rôles, goûts, valeurs).",
+    "pontHdj": null,
+    "phraseOuverture": "« Un diagnostic, ça peut soulager et aider à comprendre. Mais parfois, l'étiquette devient tellement grosse qu'elle finit par cacher tout le reste de la personne. »",
+    "briseGlace": "« Présentez-vous en 1 phrase… sans citer ni votre travail, ni votre âge, ni votre parcours de soin. »",
+    "checklist": [
+      "Tableau avec un grand cercle divisé en parts de tarte (« Les multiples parts de moi »).",
+      "Prévoir des feuilles A4 vierges et des feutres/stylos pour la variante médiatisée.",
+      "Eau et chaises en cercle."
+    ],
+    "varianteMediation": "Dessiner son « camembert identitaire » : 6 à 8 parts représentant tout ce qui nous compose (humour, passions passées ou présentes, rôle familial/amical, valeurs, souvenirs, rêves, fragilité). Observer la place réelle que devrait occuper le trouble.",
+    "objectifsTherapeutiques": [
+      "Différencier « être » un trouble et « vivre avec » un trouble (défusion identitaire).",
+      "Repérer quand on s'auto-surveille au point de confondre une émotion humaine normale avec un symptôme.",
+      "Revaloriser au moins 2 ou 3 facettes non médicales de son identité."
+    ],
+    "postureAnimateur": [
+      "Respecter ceux pour qui le diagnostic est actuellement une ancre utile ou rassurante : ne pas le nier.",
+      "Utiliser naturellement un langage axé sur la personne (« personne qui vit avec… »).",
+      "Renvoyer toute question sur la validité d'un diagnostic précis vers le psychiatre."
+    ],
+    "vigilances": [
+      "⚠️ Sentiment de vide identitaire (« j'ai été malade tellement longtemps que je ne sais plus qui je suis ») ➔ normaliser que l'identité se redécouvre petit à petit, en douceur.",
+      "⚠️ Risque de débat diagnostique ou comparatif entre troubles ➔ recentrer immédiatement sur le vécu et l'identité au-delà de l'étiquette.",
+      "⚠️ Co-animation conseillée si le groupe comporte des patients en début d'acceptation diagnostique."
+    ],
+    "planB": "Si la question « Qui suis-je ? » semble vertigineuse : passer par du concret (« 3 choses que vous aimez manger, écouter ou regarder », « une qualité que vos proches vous reconnaissent »).",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Mettre de la lumière sur les multiples facettes humaines présentes dans la salle, avant même de parler de soin.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on pose une question essentielle : quand la santé mentale a pris beaucoup de place dans une vie, comment continuer à se définir autrement que par un diagnostic ou des symptômes ? »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Insister sur le fait qu'on n'a pas à nommer ni comparer son diagnostic ici."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Présentez-vous en 1 phrase… sans citer ni votre travail, ni votre âge, ni votre parcours de soin. »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : quand l'étiquette déborde",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Explorer le double visage du diagnostic (repère utile vs prison identitaire).",
+        "axes": [
+          {
+            "titre": "Axe A — Soulagement, colère ou étiquette ?",
+            "tableau": "Ce que le diagnostic a aidé à comprendre | Ce qu'il a pris trop de place à cacher",
+            "questions": [
+              "« Est-ce qu'il vous arrive de vous demander si une émotion (être agacé, triste, enthousiaste) vient de *vous*… ou de votre trouble ? »",
+              "« Quel effet ça fait quand les autres (ou vous-même) ne vous regardent qu'à travers la loupe de la santé mentale ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : réhabiliter la personne entière",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Passer de la fusion identitaire à une identité plurielle et vivante.",
+        "axes": [
+          {
+            "titre": "Axe B — L'auto-stigmatisation silencieuse",
+            "tableau": "« Je suis [étiquette] » ➔ « Je suis [prénom], avec mes goûts, mes valeurs… et un trouble qui fait partie de ma vie »",
+            "questions": [
+              "« Entendez-vous une différence dans votre corps entre “je suis [un diagnostic]” et “je traverse / vis avec…” ? »",
+              "« Quelles étiquettes injustes avez-vous fini par croire à force de les entendre ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Mes parts vivantes hors-soin",
+            "tableau": "Goûts · Valeurs · Humour · Liens · Curiosités · Petites compétences du quotidien",
+            "questions": [
+              "« Quelle part de vous (un goût, une façon de rire, une valeur) est restée intacte malgré les tempêtes ? »",
+              "« Quelle facette aimeriez-vous faire repousser doucement dans les mois qui viennent ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Terminer en ancrant une image plus large, humaine et digne de soi.",
+        "actions": [
+          "Synthétiser 3 idées fortes : le diagnostic décrit un fonctionnement, jamais toute une personne ; une émotion normale n'est pas forcément une rechute ; les autres parts de soi peuvent repousser.",
+          "Tour de table de sortie (joker respecté) : « Citez un mot qui vous définit bien — et qui n'a rien à voir avec la médecine ! »",
+          "Laisser chacun repartir avec son « camembert identitaire » s'il a utilisé le support."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "29_transitions_apres_hdj",
+    "numero": "29",
+    "titre": "Transitions & « après-HDJ » : apprivoiser le mieux-être",
+    "sousTitre": "Mettre des mots sur la peur de rechuter, l'ambivalence face à la sortie et la continuité des appuis",
+    "axe": "Travail, identité & rétablissement",
+    "exposition": "Engageant",
+    "expositionNiveau": "alert",
+    "vigilance": "Modéré",
+    "vigilanceNiveau": "warn",
+    "publicIdeal": "Groupe fermé ou ouvert · Particulièrement pertinent pour les fins de cycle, allègements de présence ou sorties programmées",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Transition",
+      "Sortie HDJ",
+      "Rechute",
+      "Autonomie",
+      "Continuité"
+    ],
+    "resume": "Aller mieux fait parfois peur : quitter le cocon de l'HDJ, espacer les jours de venue, craindre de « tomber dans le vide ». Un groupe indispensable pour rendre l'après pensable, concret et progressif.",
+    "chaineCausale": "Amélioration clinique ou fin de prise en charge ➔ ambivalence légitime (fierté d'avancer vs peur de perdre le filet de sécurité) ➔ risque de repli anxieux ou d'idéalisation du lieu ➔ construction d'un pont concret vers l'extérieur.",
+    "pontHdj": null,
+    "phraseOuverture": "« On parle beaucoup du moment où l'on arrive en HDJ, mais très peu de ce qu'on ressent quand vient le moment d'espacer les jours ou de tourner la page. Aller mieux peut aussi faire peur — et c'est totalement normal. »",
+    "briseGlace": "« Si l'HDJ était un moyen de transport ou un objet, ce serait quoi pour vous aujourd'hui (une bouée, un tremplin, un abri, une boussole…) ? »",
+    "checklist": [
+      "Tableau avec un dessin de pont : « Aujourd'hui (HDJ) » ➔ « Piliers du pont » ➔ « Après / Dehors ».",
+      "Eau, mouchoirs, post-its.",
+      "Vérifier en amont quelles dates de sortie sont connues/annoncées pour éviter les quiproquos."
+    ],
+    "varianteMediation": "Construire collectivement la « mallette de transition » : chaque participant propose 1 ressource extérieure concrète (association, GEM, bibliothèque, activité municipale, CMP, routine matinale) qui peut jouer le rôle de pilier dehors.",
+    "objectifsTherapeutiques": [
+      "Normaliser l'ambivalence face au mieux-être et à la sortie d'un cadre contenant.",
+      "Distinguer « autonomie » et « être abandonné seul sans filet ».",
+      "Visualiser concrètement les piliers de relais extérieurs (soin ambulatoire, rythmes, liens, lieux-tiers)."
+    ],
+    "postureAnimateur": [
+      "Ne jamais prendre d'engagement individuel de maintien ou de date de sortie en plein groupe.",
+      "Valider à la fois la fierté du chemin parcouru et la tristesse de quitter des repères humains.",
+      "Encourager le lien réaliste : les rechutes ou coups de mou ne veulent pas dire qu'on est revenu à zéro."
+    ],
+    "vigilances": [
+      "⚠️ Sentiment d'abandon ou angoisse massive chez un patient dont la sortie approche ➔ valider son vécu et proposer un point dédié avec le médecin référent.",
+      "⚠️ Attention aux écarts entre participants (certains viennent d'arriver et se demandent s'ils vont un jour sortir, d'autres partent bientôt) ➔ valoriser la transmission d'expérience.",
+      "⚠️ Interdire l'idée « soit je vais parfaitement bien, soit je rechute complètement »."
+    ],
+    "planB": "Si le mot « sortie » déclenche trop d'anxiété : le remplacer par « les jours sans HDJ » (les week-ends, les vacances, les jours off) et explorer comment chacun garde un rythme et un fil dehors.",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Légitimer l'ambivalence face aux transitions et au mieux-être dans un climat rassurant.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on parle des transitions : ces moments où l'on espace les soins, où l'on reprend du terrain dehors — et de ce mélange bizarre entre fierté et peur de perdre son filet de sécurité. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Rappeler que chaque parcours a son propre rythme et qu'on ne prend aucune décision médicale de sortie en groupe."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Si l'HDJ était un moyen de transport ou un objet, ce serait quoi pour vous aujourd'hui (une bouée, un tremplin, un abri, une boussole…) ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration du vécu : la double face du mieux-être",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Mettre des mots sur l'angoisse légitime qui peut accompagner la progression.",
+        "axes": [
+          {
+            "titre": "Axe A — Quand « aller mieux » inquiète",
+            "tableau": "Fierté / envie de liberté  VS  Peur du vide / peur de rechuter / perte du groupe",
+            "questions": [
+              "« Qu'est-ce qui vous fait le plus peur quand vous imaginez avoir moins besoin de l'HDJ ? »",
+              "« Vous est-il déjà arrivé d'aller mieux… puis de vous sentir paniqué(e) à l'idée que les attentes autour de vous recommencent ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : construire le pont vers l'extérieur",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Concrétiser les piliers qui permettent de partir ou d'espacer en sécurité.",
+        "axes": [
+          {
+            "titre": "Axe B — Un coup de mou n'est pas un retour à zéro",
+            "tableau": "Progression en spirale ≠ ligne droite | Filets de sécurité qui restent actifs",
+            "questions": [
+              "« Quelle différence y a-t-il entre “avoir une semaine difficile” et “retomber tout en bas comme avant” ? »",
+              "« Quels outils ou réflexes appris ici comptez-vous garder avec vous même dehors ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Mes piliers du pont « après-HDJ »",
+            "tableau": "1 pilier soin (CMP/médecin) · 1 pilier rythme (matin/semaine) · 1 pilier lien/lieu (GEM, asso, proche)",
+            "questions": [
+              "« Qu'est-ce qui vous aide déjà à tenir vos journées *sans* HDJ (week-end, vacances, jours off) ? »",
+              "« Quel petit lieu ou rythme extérieur aimeriez-vous tester avant de passer à la suite ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Clore sur un sentiment de continuité et de capacité, jamais de rupture brutale.",
+        "actions": [
+          "Rappeler les 3 idées-clés : craindre une transition ne veut pas dire qu'on n'est pas prêt ; un pas en arrière n'efface pas le chemin ; un pont se construit brique par brique.",
+          "Tour de table de sortie (joker respecté) : « Une brique concrète de votre pont pour les prochaines semaines ? »",
+          "Rester disponible si un participant souhaite évoquer ses inquiétudes personnelles avec son référent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "30_musique_objets_ancres_sensorielles",
+    "numero": "30",
+    "titre": "Musique, objets & petites ancres : ce qui me tient dans le réel",
+    "sousTitre": "Une médiation sensorielle douce pour partager ses repères réconfortants et ses déclencheurs d'apaisement",
+    "axe": "Médiations & brise-glace",
+    "exposition": "Doux (porte d'entrée)",
+    "expositionNiveau": "ok",
+    "vigilance": "Faible",
+    "vigilanceNiveau": "ok",
+    "publicIdeal": "Groupe ouvert ou fermé · Idéal lendemain de semaine lourde, nouveaux arrivants ou groupe fatigué",
+    "dureeSeance": "60 min (variante 45 min)",
+    "tags": [
+      "Médiation",
+      "Musique",
+      "Ancrage",
+      "Sens",
+      "Ressources"
+    ],
+    "resume": "Une séance lumineuse et incarnée : partir d'une chanson-refuge, d'une odeur, d'un objet ou d'un lieu qui ramène instantanément du calme ou de la vie. Parfait pour créer du lien quand les mots directs sont épuisés.",
+    "chaineCausale": "Saturation mentale ou déconnexion du présent ➔ mobilisation des sens (son, toucher, odeur, image) ➔ court-circuit doux des ruminations et rappel de ressources personnelles ➔ co-création d'une « playlist / trousse d'ancres » du groupe.",
+    "pontHdj": null,
+    "phraseOuverture": "« Quand la tête tourne trop vite, parler et réfléchir ne suffit pas toujours. Aujourd'hui on passe par les sens — une musique, un objet, une odeur ou un lieu — pour partager ce qui nous ramène vraiment dans le réel. »",
+    "briseGlace": "« Quel bruit du quotidien (pluie, café qui coule, mer, ronronnement, train…) vous apaise presque immédiatement ? »",
+    "checklist": [
+      "Prévoir une enceinte portable si le groupe souhaite écouter de courts extraits (20–30 sec max, volume doux — facultatif).",
+      "Préparer quelques objets neutres à toucher (galet lisse, tissu doux, feuille de menthe ou bois) pour ceux qui n'ont rien apporté.",
+      "Paperboard pour noter collectivement la « Playlist & trousse d'ancres du groupe »."
+    ],
+    "varianteMediation": "Variante « Playlist de soin » : chacun propose 1 morceau « qui console », 1 morceau « qui calme » ou 1 morceau « qui redonne de l'élan ». Écoute volontaire de 30 secondes maximum par titre, sans imposer d'émotion.",
+    "objectifsTherapeutiques": [
+      "Activer des ressources concrètes de régulation sensorielle (ancrage par le présent).",
+      "Renforcer la cohésion du groupe par un partage culturel et affectif accessible.",
+      "Repérer les différences individuelles (ce qui calme l'un peut agacer l'autre) et enrichir sa propre trousse d'apaisement."
+    ],
+    "postureAnimateur": [
+      "Valoriser la singularité des goûts sans hiérarchie culturelle (classique, rap, générique TV, bruit blanc — tout compte).",
+      "Garder les extraits audio courts (30 sec) et prévenir avant d'appuyer sur lecture.",
+      "Accueillir aussi les personnes qui disent « en ce moment rien ne me fait plaisir » : valider sans forcer (un simple souvenir ou une neutralité suffit)."
+    ],
+    "vigilances": [
+      "⚠️ Une musique ou une odeur peut déclencher brutalement un souvenir triste ou traumatique ➔ prévenir avant toute diffusion, garder le volume doux et autoriser à sortir ou dire stop.",
+      "⚠️ Éviter l'injonction au bien-être forcé chez un patient en anhédonie profonde : « un truc moins désagréable que le reste » est déjà valide.",
+      "⚠️ Penser à la sensibilité sensorielle (hyperacousie, migraine) : volume bas, lumière douce."
+    ],
+    "planB": "Si la musique n'inspire pas : utiliser les 5 sens au tableau (1 chose à voir, 1 à entendre, 1 à toucher, 1 à sentir, 1 à goûter) et inviter chacun à proposer une idée concrète par sens.",
+    "deroule": [
+      {
+        "etape": "1. Accueil, cadre, météo & pensées",
+        "temps60": "00 – 10 min (10 min)",
+        "temps45": "00 – 07 min (7 min)",
+        "objectif": "Créer un climat chaleureux, sensoriel et très accessible pour relâcher la pression cognitive.",
+        "sousEtapes": [
+          {
+            "titre": "👋 1A. Accueil & présentation du thème",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Bonjour à toutes et à tous, merci d'être là. On se retrouve pour [60 / 45] minutes jusqu'à [heure exacte]. Aujourd'hui on fait une pause dans les grands débats : on va parler de nos petites ancres concrètes — une chanson, une odeur, un objet, un endroit ou un son — qui nous aident à revenir dans le réel quand ça secoue. »",
+            "repere": "Saluer chacun par son prénom (si groupe connu), donner l'heure précise de fin (sécurise l'anxiété) et situer le thème sans jargon clinique."
+          },
+          {
+            "titre": "🛡️ 1B. Rappel vivant du cadre sécurisant",
+            "duree60": "~2 min",
+            "duree45": "~1 min 30",
+            "verbatim": "« Petit rappel rapide de nos 5 repères pour que l'espace reste sûr pour tout le monde : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total — vous pouvez dire “joker” ou passer votre tour, écouter c'est déjà participer ; (3) on parle en “je”, sans juger ni étiqueter ce que vit l'autre ; (4) pas de conseils de médicaments entre nous, ça reste avec le médecin ; et (5) droit de sortir souffler 2 minutes si une émotion devient trop forte. »",
+            "repere": "Si un extrait audio est prévu, rappeler que le volume restera doux et que chacun peut demander de couper."
+          },
+          {
+            "titre": "🌤️ 1C. Météo intérieure (corps & émotions)",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Avant d'entrer dans le sujet, je vous propose une météo intérieure rapide et volontaire : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Plutôt grand soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »",
+            "repere": "Prendre la température du groupe sans commenter longuement ; repérer discrètement une grande fatigue, une tension ou un retrait pour ajuster le rythme."
+          },
+          {
+            "titre": "💭 1D. Météo des pensées & entrée dans le thème",
+            "duree60": "~3 min",
+            "duree45": "~2 min",
+            "verbatim": "« Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … » « Et pour ouvrir notre échange : Quel bruit du quotidien (pluie, café qui coule, mer, ronronnement, train…) vous apaise presque immédiatement ? »",
+            "repere": "Faire le pont naturel entre l'état mental du moment et la question d'entrée du thème, puis enchaîner sur le Temps 2."
+          }
+        ]
+      },
+      {
+        "etape": "2. Exploration sensorielle : ce qui me ramène à moi",
+        "temps60": "10 – 25 min (15 min)",
+        "temps45": "07 – 18 min (11 min)",
+        "objectif": "Mobiliser la mémoire sensorielle pour faire émerger des repères personnels variés.",
+        "axes": [
+          {
+            "titre": "Axe A — Mes ancres par les 5 sens",
+            "tableau": "Vue · Son · Toucher · Odeur · Goût (ex : tasse chaude, plaid, forêt, pluie, savon, pain grillé)",
+            "questions": [
+              "« Quel petit objet ou quelle texture (plaid, tasse chaude, galet, vêtement doux) a un effet rassurant immédiat pour vous ? »",
+              "« Y a-t-il une odeur ou un goût qui vous ramène instantanément dans un souvenir doux ou tranquille ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "3. Cœur des échanges : la musique & la trousse anti-tempête",
+        "temps60": "25 – 48 min (23 min)",
+        "temps45": "18 – 37 min (19 min)",
+        "objectif": "Partager une médiation musicale/culturelle et composer une boîte à idées utilisable dès ce soir.",
+        "axes": [
+          {
+            "titre": "Axe B — Une chanson-refuge (ou un son qui tient debout)",
+            "tableau": "Musique pour « pleurer / vider » · pour « calmer » · pour « se remettre en route »",
+            "questions": [
+              "« Quelle musique ou quel livre/série vous a déjà servi de refuge dans un moment difficile ? »",
+              "« Utilisez-vous parfois une chanson pour accompagner une émotion plutôt que pour la chasser ? »"
+            ]
+          },
+          {
+            "titre": "Axe C — Ma « trousse d'ancres » en 1 minute",
+            "tableau": "1 ancre de poche (clé, galet, parfum) + 1 ancre maison + 1 ancre écoute",
+            "questions": [
+              "« Si vous deviez glisser 2 petites choses calmantes dans votre poche ou votre sac, ce serait quoi ? »",
+              "« Qu'est-ce qui a changé dans le groupe d'écouter ce qui fonctionne pour les autres ? »"
+            ]
+          }
+        ]
+      },
+      {
+        "etape": "4. Synthèse & atterrissage",
+        "temps60": "48 – 60 min (12 min)",
+        "temps45": "37 – 45 min (8 min)",
+        "objectif": "Repartir avec une ressource sensorielle immédiate et une trace collective positive.",
+        "actions": [
+          "Lire brièvement la liste collective écrite au paperboard (possibilité de prendre une photo de la feuille sans nom).",
+          "Micro-ancrage sensoriel de 30 secondes : sentir la température de l'air, la chaise sous soi, et choisir un repère agréable dans la pièce.",
+          "Tour de table de sortie en 1 mot (joker respecté) : « Une ancre que vous avez envie de tester ou de retrouver ce soir ? »"
         ]
       }
     ]
